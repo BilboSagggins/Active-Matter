@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-11-30",
   "maps": [
     {
       "id": "cargo",
@@ -892,7 +892,7 @@
       "id": "down",
       "name": "Downtown",
       "image": "maps/downtown.webp",
-      "summary": "Large urban map with room to avoid traffic. Police and SWAT enemies.",
+      "summary": "Large urban map with room to avoid traffic. Police and SWAT enemies. Since 0.5.0.70 player spawns sit farther from buildings, a safe strip runs along the map edges and wall-climbing Mimics no longer attack in the first seconds of a raid.",
       "nodes": [
         {
           "x": 48.5,
@@ -1150,7 +1150,7 @@
       "id": "icarus",
       "name": "Icarus Offices",
       "image": "",
-      "summary": "The floating Vanilla skyscraper above Saltriver City (To the Sky). Since 0.5.0.33 a portal pair links the tilted gravity island at the lower east entrance with the inverted floor at the top of the building. Marker positions are schematic. 0.5.0.46 added navigation signs and arrows, fixed the elevator-shaft ↔ shopping-gallery portal exits and stopped endless respawns in the gravity zones above Vanilla Mall.",
+      "summary": "The floating Vanilla skyscraper above Saltriver City (To the Sky). Since 0.5.0.33 a portal pair links the tilted gravity island at the lower east entrance with the inverted floor at the top of the building. Marker positions are schematic. 0.5.0.46 added navigation signs and arrows, fixed the elevator-shaft ↔ shopping-gallery portal exits and stopped endless respawns in the gravity zones above Vanilla Mall. 0.5.0.70 replaced the one-way portal exit markers, added arrows through the floating labyrinth and made gravity zones clearer; themed loot now spawns in the casino in the Vanilla Business Center's hotel section (position not documented).",
       "links": [],
       "nodes": [
         {

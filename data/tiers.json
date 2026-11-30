@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "sources": {
     "blog": {
       "name": "activematter.blog",
@@ -565,6 +565,10 @@
     }
   ],
   "patchNotes": [
+    {
+      "patch": "0.5.0.70",
+      "change": "Omega Mimic: one explosion now hurts at most three nearby tendrils (blast damage unchanged), so a grenade to the body center no longer shreds it; the flower traps it leaves behind are capped and no longer grow in mid-air; its Legendary Container is redesigned and now counts as a safe. Flowermen can no longer dash through doors closing on them or through closed iron doors. Safe Containers: a single item from an oversized stack (e.g. one RPG-7 rocket) fits in an empty one, and weapon swaps no longer get blocked by the old weapon. Chronogene bonuses end when the chronogene leaves its slot. Downtown: spawns moved away from buildings, wall-climbing Mimic spawn zone shrunk and they no longer attack in the first seconds of a raid. Icarus Offices: new one-way-portal exit markers, arrows through the floating labyrinth and clearer gravity zones. Themed loot now spawns in the casino in the Vanilla Business Center's hotel section. Culling of Dogorsk: daily ticket reset no longer kicks squad leaders and the safe-module keycard container no longer spawns out of bounds. Controller aim assist against players cut by 25%."
+    },
     {
       "patch": "0.5.0.67",
       "change": "Power Plant: enemies now spawn in several previously empty large buildings, and the monster transformation item moved somewhere easier to reach. Icarus Offices: Medbay double doors and the unpowered first-floor door no longer start open; Adam's drawing placement fixed. Keycard doors open and close reliably again. Weapons and armor plates now save properly after extracting from an Isolated Raid. Vehicles grip better (climb out of pits and up hills, handle sand, automatics downshift on wheel slip); the BTR-80A gets locked differentials and better pulling power, plus a dry-fire click and damaged-gun warning for the gunner. Grenade radial menu (G / LB / L1) now groups incendiary, tactical and frag. Fixed the RPG-7 sometimes exploding in your hands and the Zarya 3 Stun Grenade rolling endlessly. Harmonization window split into Harmonization Protocol (free rewards) and Merit Offers (bought with Merits)."
