@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-01T02:25:03.409Z",
+  "updated": "2026-12-01T22:45:56.883Z",
   "source": "Steam news for app 2887580",
   "items": [
+    {
+      "date": "2026-12-01",
+      "title": "The \"To the Sky\" Harmonization Cycle Has Begun!",
+      "kind": "news",
+      "summary": "This new Cycle lets you get your hands on the STG77 A3, now with a rail for any optic and chambered in subsonic .300 BLK. Pair it with a suppressor, and it runs whisper-quiet. Meanwhile, the AEK-999 general-purpose machine gun is waiting for Operatives out in the Multiverse.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003034"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Update 0.5.0.77",
+      "kind": "patch",
+      "summary": "Gameplay and Balance Fixed a bug where boulders thrown by the Omega Mimic could deal no damage to Operatives on a direct hit. Vehicles can no longer drive through the Purge device. Fixed a bug that caused some monsters to lose sight of an active Purge device when it was placed behind an obstacle.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002836"
+    },
     {
       "date": "2026-11-30",
       "title": "How The Multiverse Sounds: An Interview With Alex Pavlov",
@@ -169,20 +183,6 @@
       "kind": "news",
       "summary": "Thanks to every Operative playing the game on these devices and sharing their impressions. We’ll see you in the Multiverse!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114045537"
-    },
-    {
-      "date": "2026-10-25",
-      "title": "Over 500,000 Copies of Active Matter!",
-      "kind": "news",
-      "summary": "“Half a million copies is a very strong result for a hardcore game like ours,” says Anton Yudintsev, co-founder of Gaijin Entertainment. “What is especially encouraging is that sales have remained remarkably steady since launch.",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114042101"
-    },
-    {
-      "date": "2026-10-23",
-      "title": "Test your perception",
-      "kind": "news",
-      "summary": "Operatives, time to test your attention to detail! The Agency has received two images of the same location, but the details don’t match. Spot five differences and report your findings in the comments. Take your time: some changes are easy to miss! [img src=\" [img src=\"",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114036982"
     }
   ]
 }
