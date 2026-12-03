@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-12",
+  "updated": "2026-12-03",
   "order": [
     "Default",
     "Alpha",
@@ -1290,7 +1290,7 @@
       "kind": "Shop",
       "inv": null,
       "level": null,
-      "note": "Added in To the Sky (Nov 11, 2026). How it unlocks isn't documented yet; Saltriver City armories and military containers hold US/NATO weapons."
+      "note": "Sold for Merits in the To the Sky Harmonization Cycle's Merit Offers (Dec 1, 2026)."
     },
     {
       "name": "STG77 A3",
@@ -1299,7 +1299,7 @@
       "kind": "Shop",
       "inv": null,
       "level": null,
-      "note": "Added in To the Sky (Nov 11, 2026). How it unlocks isn't documented yet; Saltriver City armories and military containers hold US/NATO weapons."
+      "note": "Reward from the To the Sky Harmonization Cycle (Dec 1, 2026). Has an optic rail and fires subsonic .300 BLK; near-silent with a suppressor."
     },
     {
       "name": "Wolverine",
@@ -1308,16 +1308,16 @@
       "kind": "Shop",
       "inv": null,
       "level": null,
-      "note": "Added in To the Sky (Nov 11, 2026). How it unlocks isn't documented yet; Saltriver City armories and military containers hold US/NATO weapons."
+      "note": "Sold for Merits in the To the Sky Harmonization Cycle's Merit Offers (Dec 1, 2026)."
     },
     {
       "name": "AEK-999",
       "type": "weapon",
       "sub": "Machine gun",
-      "kind": "Shop",
-      "inv": null,
+      "kind": "Investigation",
+      "inv": "Badger's Trail",
       "level": null,
-      "note": "Added in To the Sky (Nov 11, 2026). How it unlocks isn't documented yet; Saltriver City armories and military containers hold US/NATO weapons."
+      "note": "Unlocked by the Badger's Trail investigation (stages not documented yet). A suppressor for it is sold separately (Dec 1, 2026)."
     },
     {
       "name": "KSVK",
@@ -1335,7 +1335,7 @@
       "kind": "Shop",
       "inv": null,
       "level": null,
-      "note": "Added in To the Sky (Nov 11, 2026). How it unlocks isn't documented yet; Saltriver City armories and military containers hold US/NATO weapons."
+      "note": "Sold for Merits in the To the Sky Harmonization Cycle's Merit Offers (Dec 1, 2026)."
     }
   ],
   "notes": [

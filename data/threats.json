@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "rules": [
     "Plant-like enemies (Flowermen, Dendroids, Swarms): burn them.",
     "Anything with a human head: aim for the head.",
@@ -13,9 +13,9 @@
      "does":"Abandoned eight-wheeled armored carrier with a 30 mm autocannon, spotted on Dalniy Island and in Anguka Anga during special raids (added Oct 30, 2026). Its armor stops bullets and claws. It needs a scavenged fuel canister and ammunition to run; whoever gets it going first drives it. Since 0.5.0.67 it handles off-road terrain much better (rigidly locked differentials, keeps optimal RPM under load), so it can now reach hills and pits it used to get stuck on.",
      "beat":["Listen for engine noise or cannon fire and reroute.","If you can't avoid it, get into hard cover fast.","An RPG-7 can destroy it."],
      "drops":"Unconfirmed.","source":"https://activematter.game/en/news/374"},
-    {"name":"Distorted","kind":"Monster","danger":2,"counters":["Suppressed","Headshot","Shotgun"],"where":["mil","dog","dam"],
-     "does":"Lies dormant like a pile of clothes until noise wakes it, then dashes and short-teleports at you. Reworked in the To the Sky update (Nov 11, 2026) to be more predictable, and no longer slides during attacks.",
-     "beat":["Suppressed headshot while it's still asleep is the safest kill.","Don't open up on a sleeping group with a loud rifle; it wakes the rest.","Lair variants scream to summon more. Kill the screamer first."],
+    {"name":"Distorted","kind":"Monster","danger":2,"counters":["Suppressed","Headshot","Shotgun"],"where":["mil","dog","dam","factory"],
+     "does":"Lies dormant like a pile of clothes until noise wakes it, then dashes and short-teleports at you. Reworked in the To the Sky update (Nov 11, 2026) to be more predictable, and no longer slides during attacks. Since 0.5.0.77 a Distorted squad guards the final portal in Culling of Dogorsk, and the Factory lair near the gas station sits in the open instead of inside the truck.",
+     "beat":["Suppressed headshot while it's still asleep is the safest kill.","Don't open up on a sleeping group with a loud rifle; it wakes the rest.","Lair variants scream to summon more. Kill the screamer first.","Culling of Dogorsk: let the Purge device finish before pushing the final portal; its purge wave hits the Distorted guards too (0.5.0.77)."],
      "drops":"Distorted remains (Chronogenes); rarely Pristine remains."},
     {"name":"Hunter Distorted","kind":"Monster","danger":3,"counters":["Suppressed","Headshot"],"where":[],
      "does":"Echolocation pulse finds you through walls from about 100 m.",
@@ -59,7 +59,7 @@
      "drops":"Unconfirmed.","source":"https://activematter.game/en/news/385"},
     {"name":"Omega Mimic","kind":"Boss","danger":4,"counters":["Explosives","Rifle","Range"],"where":["dog"],
      "does":"Huge armored Mimic that has swallowed several vehicles and holds Dogorsk's city center in the Culling of Dogorsk isolated raid (opened Nov 19, 2026). Up close its tendrils hit you even behind cover; at range it throws concrete chunks or drags you under its body. It also fires a burning beam (0.5.0.55 added charge-up and firing sounds for it). Its attacks can damage your devices and turrets.",
-     "beat":["Killing it is optional but makes extraction much easier.","Bring explosives, but expect to need more than one RPG-7 rocket: 0.5.0.33 cut the shaped-charge jet to 200 damage (blast damage unchanged).","Don't trust cover at close range; keep your distance and listen for the beam's charge-up.","The center-screen hit indicator is off for Alpha and Omega Mimics since 0.5.0.55, so don't rely on it to confirm hits.", "0.5.0.70 fixed grenades over-damaging it: one blast now hits at most three nearby tendrils, so plan on more explosives than before. The flower traps that sprout after it dies are now capped in number."],
+     "beat":["Killing it is optional but makes extraction much easier.","Bring explosives, but expect to need more than one RPG-7 rocket: 0.5.0.33 cut the shaped-charge jet to 200 damage (blast damage unchanged).","Don't trust cover at close range; keep your distance and listen for the beam's charge-up.","The center-screen hit indicator is off for Alpha and Omega Mimics since 0.5.0.55, so don't rely on it to confirm hits.", "0.5.0.70 fixed grenades over-damaging it: one blast now hits at most three nearby tendrils, so plan on more explosives than before. The flower traps that sprout after it dies are now capped in number.","0.5.0.77 fixed its thrown boulders doing no damage, so direct hits hurt again: keep moving at range."],
      "drops":"Omega Mimic Core and a Legendary Container that can hold a fully kitted-out weapon (redesigned as a safe in 0.5.0.70). Killing it unlocks its Bestiary entry (0.5.0.55).","source":"https://activematter.game/en/news/405"},
     {"name":"Wall-climber Mimic","kind":"Monster","danger":2,"counters":["Range","Cover"],"where":["down","park"],
      "does":"New Mimic variant in Saltriver City (To the Sky, Nov 11, 2026). Climbs walls and throws clumps of matter at you from range.",

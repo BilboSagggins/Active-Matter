@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-22",
+  "updated": "2026-12-03",
   "route": [
     {"step": "Start in Isolated Raids", "detail": "Isolated Raids are PvE only (green icon on the mission board). Learn maps and extractions there before Open Raids (blue). Reroll operative objectives for easier ones with the same payout; you start with 3 rerolls."},
     {"step": "Alpha → Beta", "detail": "Alpha is free (10,000 credits, Shegolskoe access, more Shelter storage). For Beta, extract once each from Shegolskoe, Factory and Airport. Beta unlocks the Park investigation and a batch of cheap investigations."},
@@ -35,7 +35,7 @@
     {"level": "Zeta – Mu", "tokens": "?", "needs": "Not documented yet", "unlocks": "Higher investigations and gear; Mu gives permanent cross-timeline unlocks"}
   ],
   "reset": {
-    "kept": "Merits, Prime, and equipped gear (moved to a temporary stash). Shelter items stay but may become decorative only.",
+    "kept": "Merits, Prime, and equipped gear (moved to a temporary stash). Shelter items stay but may become decorative only. Since 0.5.0.77 each new timeline can also add a permanent bonus skill-tree point (up to three total), and one started while two Harmonization Cycles overlap unlocks both if Cycle 2 isn't unlocked yet.",
     "lost": "Equipped chronogenes. Monolith access drops back to Alpha."
   },
   "investigations": [

@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-19",
+  "updated": "2026-12-03",
   "skills": {
     "how": [
       "Each time your operative levels up you get materials and pick one passive skill from a skill tree.",
       "The tree is different for every player and reshuffles with each new Personal Timeline, so there's no fixed best order. Pick by goal instead.",
-      "Skills stack with your body sleeve and chronogenes. Check Modified Stats on the Characteristics screen after each pick; some bonuses stack less than 1:1."
+      "Skills stack with your body sleeve and chronogenes. Check Modified Stats on the Characteristics screen after each pick; some bonuses stack less than 1:1.", "Since 0.5.0.77 starting a new Personal Timeline can grant a permanent bonus skill-tree point, up to three total (https://activematter.game/en/news/408)."
     ],
     "priorities": [
       {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "sources": {
     "blog": {
       "name": "activematter.blog",
@@ -565,6 +565,10 @@
     }
   ],
   "patchNotes": [
+    {
+      "patch": "0.5.0.77",
+      "change": "Omega Mimic's thrown boulders deal damage on a direct hit again. Vehicles can't drive through the Purge device, and monsters no longer lose track of a Purge device placed behind cover. Culling of Dogorsk: a Distorted squad now guards the final portal (the Purge wave hits them too). Killing squadmates no longer counts for kill stats, dailies, achievements or Monolith requirements. Fusion recipes can call for enriched components. FD-12 underbarrel and tactical slots are back. Spectrum Scope 1-4x is sold in the Shop again. Extracting an enriched RDG-M no longer unlocks the RDG-U blueprint by mistake. Grenade radial menu dims grenades you don't have. Cargo Port: enemies no longer spawn inside objects. Factory: the Distorted lair by the gas station moved out of the truck into the open. Each new Personal Timeline can now add a permanent bonus skill-tree point, up to three. Same day (Dec 1): the To the Sky Harmonization Cycle started, with the STG77 A3 (optic rail, subsonic .300 BLK), Ammo and Equipment airdrop signal grenades, the RDG-U smoke, an explosive crossbow bolt and sleeve accessories; Merit Offers carry the Cicada sleeve and the FD-12, 6P67 and Wolverine. The AEK-999 comes from the Badger's Trail investigation."
+    },
     {
       "patch": "0.5.0.70",
       "change": "Omega Mimic: one explosion now hurts at most three nearby tendrils (blast damage unchanged), so a grenade to the body center no longer shreds it; the flower traps it leaves behind are capped and no longer grow in mid-air; its Legendary Container is redesigned and now counts as a safe. Flowermen can no longer dash through doors closing on them or through closed iron doors. Safe Containers: a single item from an oversized stack (e.g. one RPG-7 rocket) fits in an empty one, and weapon swaps no longer get blocked by the old weapon. Chronogene bonuses end when the chronogene leaves its slot. Downtown: spawns moved away from buildings, wall-climbing Mimic spawn zone shrunk and they no longer attack in the first seconds of a raid. Icarus Offices: new one-way-portal exit markers, arrows through the floating labyrinth and clearer gravity zones. Themed loot now spawns in the casino in the Vanilla Business Center's hotel section. Culling of Dogorsk: daily ticket reset no longer kicks squad leaders and the safe-module keycard container no longer spawns out of bounds. Controller aim assist against players cut by 25%."
