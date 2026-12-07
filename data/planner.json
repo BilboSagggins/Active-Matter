@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "order": [
     "Default",
     "Alpha",
@@ -14,12 +14,14 @@
     "Kappa",
     "Lambda",
     "Mu",
+    "Nu",
+    "Xi",
     "Chain",
     "Edition"
   ],
   "investigations": {
     "Night Courier's SMG": {
-      "level": "Beta",
+      "level": "Gamma",
       "tokens": 100,
       "mobs": [
         [
@@ -43,7 +45,7 @@
       "gives": "PP-19-01 blueprint, PP-19-01 Suppressor, AK tactical stock"
     },
     "Outer Perimeter": {
-      "level": "Beta",
+      "level": "Delta",
       "tokens": 75,
       "mobs": [],
       "maps": [],
@@ -56,7 +58,7 @@
       "gives": "Mosin carbine, SKS, Mosin sniper recipes, Thermal Scope SHA 3.6x"
     },
     "Dangerous Medicine": {
-      "level": "Beta",
+      "level": "Delta",
       "tokens": 50,
       "mobs": [],
       "maps": [
@@ -74,8 +76,8 @@
       "gives": "Regeneration injector, Medium Backpack"
     },
     "Distorted Chronogene Study": {
-      "level": "Beta",
-      "tokens": 75,
+      "level": "Delta",
+      "tokens": 50,
       "mobs": [
         [
           "Distorted",
@@ -99,8 +101,8 @@
       "gives": "Rare chronogene recipe from Distorted, BN9 Suppressor"
     },
     "Urban Withdrawal": {
-      "level": "Gamma",
-      "tokens": 150,
+      "level": "Epsilon",
+      "tokens": 125,
       "mobs": [],
       "maps": [],
       "steps": [
@@ -112,8 +114,8 @@
       "gives": "AKM, AKS-74U, Makarov recipes, 1P63 Collimator, PBS-1 Suppressor"
     },
     "American Classics": {
-      "level": "Delta",
-      "tokens": 350,
+      "level": "Zeta",
+      "tokens": 300,
       "mobs": [
         [
           "Distorted",
@@ -136,8 +138,8 @@
       "gives": "M24 blueprint, SAB PM2 5-25x scope"
     },
     "Natural Link": {
-      "level": "Epsilon",
-      "tokens": 500,
+      "level": "Eta",
+      "tokens": 325,
       "mobs": [
         [
           "Dendroid",
@@ -160,7 +162,7 @@
       "gives": "PP-2000 blueprint, EXPS3 Collimator, PP-2000 Suppressor"
     },
     "The Helmet Field Trials": {
-      "level": "Epsilon",
+      "level": "Theta",
       "tokens": 500,
       "mobs": [
         [
@@ -184,7 +186,7 @@
       "gives": "EDH-Gen V helmet blueprint, USSR Hiking Backpack"
     },
     "Double Accounting": {
-      "level": "Eta",
+      "level": "Kappa",
       "tokens": 800,
       "mobs": [
         [
@@ -217,7 +219,7 @@
       "gives": "RSh-12 blueprint, PK-06 Collimator, K2D Flashlight, Dlan-3, 3 Ceramic (L) plates"
     },
     "The Link for a Better Stock": {
-      "level": "Eta",
+      "level": "Kappa",
       "tokens": 1350,
       "mobs": [
         [
@@ -240,7 +242,7 @@
       "gives": "M249 Para blueprint, M249 collapsible stock, TA31 4x"
     },
     "The Watchman's Footsteps": {
-      "level": "Theta",
+      "level": "Lambda",
       "tokens": 1700,
       "mobs": [
         [
@@ -262,7 +264,7 @@
       "gives": "Origin-12 blueprint, Moosemark Collimator"
     },
     "Controlled Impulse": {
-      "level": "Iota",
+      "level": "Mu",
       "tokens": 2800,
       "mobs": [
         [
@@ -295,7 +297,7 @@
       "gives": "AR416A5 blueprint, F-Def GLC stock, EXPS3, Dlan-3, Eclipse Suppressor"
     },
     "Trial by Fire": {
-      "level": "Iota",
+      "level": "Mu",
       "tokens": 3100,
       "mobs": [
         [
@@ -328,7 +330,7 @@
       "gives": "RPL-20 blueprint, RPK-16 bipod, Z-KO RK2 grip, Dlan-3, K2D, 1P69 1-10x"
     },
     "A Scope in the Ashes": {
-      "level": "Iota",
+      "level": "Mu",
       "tokens": 3600,
       "mobs": [
         [
@@ -352,7 +354,7 @@
       "gives": "SVDM blueprint, SVDM suppressor, PPO 5-15x"
     },
     "Suppressor's Whisper": {
-      "level": "Iota",
+      "level": "Mu",
       "tokens": 1400,
       "mobs": [
         [
@@ -374,7 +376,7 @@
       "gives": "Suppressor for SVDM blueprint"
     },
     "The Impact That Came From Above": {
-      "level": "Iota",
+      "level": "Mu",
       "tokens": 2500,
       "mobs": [],
       "maps": [
@@ -390,7 +392,7 @@
       "gives": "Titan (S) plate blueprint, Large Rig"
     },
     "Patterns In the Rust": {
-      "level": "Kappa",
+      "level": "Nu",
       "tokens": 3200,
       "mobs": [],
       "maps": [
@@ -407,7 +409,7 @@
       "gives": "Titan (L) plate blueprint, USSR Climber's Backpack"
     },
     "Helmet of the Vanishing Soldier": {
-      "level": "Kappa",
+      "level": "Nu",
       "tokens": 3700,
       "mobs": [
         [
@@ -430,7 +432,7 @@
       "gives": "TFMK-I helmet blueprint"
     },
     "Hope for the Wicked": {
-      "level": "Kappa",
+      "level": "Nu",
       "tokens": 7500,
       "mobs": [
         [
@@ -454,8 +456,8 @@
       "gives": "EV-MG blueprint, EXPS3"
     },
     "Cold Trail": {
-      "level": "Lambda",
-      "tokens": 2800,
+      "level": "Xi",
+      "tokens": 6500,
       "mobs": [
         [
           "Turned Soldier",
@@ -480,7 +482,7 @@
       "gives": "SCAR-H blueprint, DBAL-A2, Gunslinger Grip, Tyr grip, M600 light, SAB PM2"
     },
     "Large Caliber": {
-      "level": "Lambda",
+      "level": "Xi",
       "tokens": 8000,
       "mobs": [
         [
@@ -513,8 +515,8 @@
       "gives": "M82A1 blueprint, IHPS helmet, PPO 5-15x, M82A1 cheek pad, Tyr grip"
     },
     "Jay's Negotiations": {
-      "level": "Epsilon",
-      "tokens": 1500,
+      "level": "Zeta",
+      "tokens": 500,
       "mobs": [],
       "maps": [],
       "steps": [],
@@ -522,8 +524,8 @@
       "gives": "Jay sleeve"
     },
     "Psychologist's Gambit": {
-      "level": "Zeta",
-      "tokens": 2200,
+      "level": "Eta",
+      "tokens": 750,
       "mobs": [
         [
           "Invisible",
@@ -556,8 +558,8 @@
       "gives": "Psychologist sleeve"
     },
     "Mermaid's Concerns": {
-      "level": "Theta",
-      "tokens": 4000,
+      "level": "Iota",
+      "tokens": 2250,
       "mobs": [],
       "maps": [],
       "steps": [],
@@ -565,8 +567,8 @@
       "gives": "Mermaid sleeve"
     },
     "Black Hat, White Hat": {
-      "level": "Iota",
-      "tokens": 7000,
+      "level": "Kappa",
+      "tokens": 3500,
       "mobs": [
         [
           "Turned Soldier",
@@ -589,8 +591,8 @@
       "gives": "Hunter sleeve"
     },
     "Phantom's Frequency": {
-      "level": "Kappa",
-      "tokens": 9000,
+      "level": "Mu",
+      "tokens": 6800,
       "mobs": [],
       "maps": [],
       "steps": [],
@@ -598,7 +600,7 @@
       "gives": "Phantom sleeve"
     },
     "Ghost": {
-      "level": "Kappa",
+      "level": "Nu",
       "tokens": 9000,
       "mobs": [],
       "maps": [],
@@ -739,18 +741,16 @@
       "type": "weapon",
       "sub": "Assault rifle",
       "kind": "Monolith",
-      "inv": null,
-      "level": "Gamma",
-      "note": "Blueprint unlocks at Monolith Gamma. Also included in Advanced/Deluxe editions."
+      "level": "Delta",
+      "note": "Replicator recipe at Monolith Delta (100 tokens). Also in Advanced/Deluxe editions."
     },
     {
       "name": "M110A1",
       "type": "weapon",
       "sub": "DMR",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Lambda",
+      "note": "Monolith Lambda shop (2,400 tokens); also raid loot."
     },
     {
       "name": "Origin-12",
@@ -765,10 +765,9 @@
       "name": "Scorpion EVO 3",
       "type": "weapon",
       "sub": "SMG",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Kappa",
+      "note": "Monolith Kappa shop (1,050 tokens); also raid loot."
     },
     {
       "name": "AEK-971",
@@ -783,10 +782,9 @@
       "name": "SCAR-L",
       "type": "weapon",
       "sub": "Assault rifle",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Kappa",
+      "note": "Monolith Kappa shop (1,250 tokens); also raid loot."
     },
     {
       "name": "SCAR-H",
@@ -855,55 +853,49 @@
       "name": "UMP45",
       "type": "weapon",
       "sub": "SMG",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Delta",
+      "note": "Monolith Delta shop (125 tokens); also raid loot."
     },
     {
       "name": "AK-103",
       "type": "weapon",
       "sub": "Assault rifle",
       "kind": "Monolith",
-      "inv": null,
-      "level": "Epsilon",
-      "note": "Unlocks at Monolith Epsilon."
+      "level": "Theta",
+      "note": "Monolith Theta shop (600 tokens) per the wiki; also raid loot."
     },
     {
       "name": "AK-12",
       "type": "weapon",
       "sub": "Assault rifle",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Kappa",
+      "note": "Monolith Kappa shop (1,200 tokens); also raid loot."
     },
     {
       "name": "XV ACP",
       "type": "weapon",
       "sub": "SMG",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Xi",
+      "note": "Monolith Xi shop (6,500 tokens); also raid loot."
     },
     {
       "name": "SPAS-12",
       "type": "weapon",
       "sub": "Shotgun",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Zeta",
+      "note": "Monolith Zeta shop (30 tokens); also raid loot."
     },
     {
       "name": "DP-12",
       "type": "weapon",
       "sub": "Shotgun",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Iota",
+      "note": "Monolith Iota shop (800 tokens); also raid loot."
     },
     {
       "name": "M249 Para",
@@ -936,10 +928,9 @@
       "name": "ASh-12",
       "type": "weapon",
       "sub": "Assault rifle",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Nu",
+      "note": "Monolith Nu shop (4,800 tokens); also raid loot."
     },
     {
       "name": "EV-MG",
@@ -954,10 +945,9 @@
       "name": "MB590",
       "type": "weapon",
       "sub": "Shotgun",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Alpha",
+      "note": "Monolith Alpha shop (50 tokens); also raid loot."
     },
     {
       "name": "SOK-94 Vepr",
@@ -1026,10 +1016,9 @@
       "name": "CF-400 Flamethrower",
       "type": "weapon",
       "sub": "Special",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Eta",
+      "note": "Monolith Eta shop (175 tokens); also raid loot."
     },
     {
       "name": "RPG-7",
@@ -1125,10 +1114,9 @@
       "name": "MP-443",
       "type": "weapon",
       "sub": "Pistol",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "kind": "Monolith",
+      "level": "Eta",
+      "note": "Monolith Eta shop (175 tokens); also raid loot."
     },
     {
       "name": "Ballistic helmet TFMK-I",
@@ -1155,7 +1143,7 @@
       "kind": "Investigation",
       "inv": "Large Caliber",
       "level": null,
-      "note": "Stage reward; also raid loot."
+      "note": "Stage reward; also Monolith Mu shop (2,800 tokens) and raid loot."
     },
     {
       "name": "SF / A3 / PASGT Helmet",
@@ -1164,7 +1152,7 @@
       "kind": "Shop",
       "inv": null,
       "level": null,
-      "note": "Shop, editions or raid loot."
+      "note": "A3 at Monolith Delta (75 tokens), SF at Zeta (275); also editions and raid loot."
     },
     {
       "name": "Tank crew helmet",
@@ -1200,7 +1188,7 @@
       "kind": "Shop",
       "inv": null,
       "level": null,
-      "note": "Raid loot (Headquarters south gas station); Double Accounting gives 3 Ceramic (L)."
+      "note": "Monolith Iota (L, 800 tokens) and Kappa (XL, 1,200); raid loot (Headquarters south gas station); Double Accounting gives 3 Ceramic (L)."
     },
     {
       "name": "Steel armor plates",
@@ -1216,9 +1204,8 @@
       "type": "gear",
       "sub": "Rig",
       "kind": "Monolith",
-      "inv": null,
-      "level": "Theta",
-      "note": "Shop 4,500 credits or 1,500 tokens at Theta; Replicator."
+      "level": "Lambda",
+      "note": "Shop 4,500 credits or 1,500 tokens at Monolith Lambda; Replicator."
     },
     {
       "name": "Large Rig",
@@ -1227,7 +1214,7 @@
       "kind": "Investigation",
       "inv": "The Impact That Came From Above",
       "level": null,
-      "note": "Stage 2 reward."
+      "note": "Stage 2 reward; also Monolith Kappa shop (1,100 tokens)."
     },
     {
       "name": "Small Rig",
@@ -1243,9 +1230,8 @@
       "type": "gear",
       "sub": "Backpack",
       "kind": "Monolith",
-      "inv": null,
-      "level": "Gamma",
-      "note": "Unlocked from the Monolith (exact level not documented)."
+      "level": "Iota",
+      "note": "Monolith Iota shop (800 tokens)."
     },
     {
       "name": "USSR Hiking Backpack",
@@ -1272,7 +1258,7 @@
       "kind": "Investigation",
       "inv": "Dangerous Medicine",
       "level": null,
-      "note": "Also editions and loot."
+      "note": "Also Monolith Eta shop (300 tokens), editions and loot."
     },
     {
       "name": "Safe container",
@@ -1287,28 +1273,25 @@
       "name": "6P67",
       "type": "weapon",
       "sub": "Assault rifle",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Sold for Merits in the To the Sky Harmonization Cycle's Merit Offers (Dec 1, 2026)."
+      "kind": "Monolith",
+      "level": "Lambda",
+      "note": "Monolith Lambda shop (2,800 tokens); also sold for Merits in the To the Sky Cycle's Merit Offers."
     },
     {
       "name": "STG77 A3",
       "type": "weapon",
       "sub": "Assault rifle",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Reward from the To the Sky Harmonization Cycle (Dec 1, 2026). Has an optic rail and fires subsonic .300 BLK; near-silent with a suppressor."
+      "kind": "Monolith",
+      "level": "Eta",
+      "note": "Monolith Eta shop (400 tokens); also a To the Sky Harmonization Cycle reward. Optic rail, subsonic .300 BLK."
     },
     {
       "name": "Wolverine",
       "type": "weapon",
       "sub": "Assault rifle",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Sold for Merits in the To the Sky Harmonization Cycle's Merit Offers (Dec 1, 2026)."
+      "kind": "Monolith",
+      "level": "Mu",
+      "note": "Monolith Mu shop (2,650 tokens); also sold for Merits in the To the Sky Cycle's Merit Offers."
     },
     {
       "name": "AEK-999",
@@ -1317,7 +1300,7 @@
       "kind": "Investigation",
       "inv": "Badger's Trail",
       "level": null,
-      "note": "Unlocked by the Badger's Trail investigation (stages not documented yet). A suppressor for it is sold separately (Dec 1, 2026)."
+      "note": "Unlocked by the Badger's Trail investigation (Monolith Xi, 9,250 tokens; stages not documented yet). Its suppressor is a separate Xi purchase (3,500 tokens)."
     },
     {
       "name": "KSVK",
@@ -1332,14 +1315,13 @@
       "name": "FD-12",
       "type": "weapon",
       "sub": "Shotgun",
-      "kind": "Shop",
-      "inv": null,
-      "level": null,
-      "note": "Sold for Merits in the To the Sky Harmonization Cycle's Merit Offers (Dec 1, 2026)."
+      "kind": "Monolith",
+      "level": "Kappa",
+      "note": "Monolith Kappa shop (900 tokens); also sold for Merits in the To the Sky Cycle's Merit Offers."
     }
   ],
   "notes": [
     "Weapons and gear not tied to an investigation can be bought in the Shop or found in raids; extracting one unlocks its Replicator recipe.",
-    "Tier III of a stat chronogene needs pristine remains or Tier III synthesis (Monolith Epsilon). Ability chronogenes come from synthesis or the Distorted Chronogene Study recipe."
+    "Tier III of a stat chronogene needs pristine remains or Tier III synthesis (Monolith Theta). Ability chronogenes come from synthesis or the Distorted Chronogene Study recipe."
   ]
 }

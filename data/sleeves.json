@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "how": [
     "You pick a starting operative at the start of each Personal Timeline. Each operative has a starter investigation that unlocks a sleeve and opens a second one: Steel and Analysis → Guardian → To Serve and Protect → Vanguard (Mariko Sato); Field Work Protocol → Pulse → Bulwark on the Frontline → Bulwark (Genevieve Brennan); Rock of Solitude → Rock → Predator's Trail (Kwame Mensah); The Price of Progress → Fugitive → Strategist Protocol → Fuse (Joris van Dijk).",
     "Other operatives' starter chains open after you complete a Monolith Cycle, and finishing a cycle lets you pick a new default sleeve.",
@@ -108,7 +108,7 @@
       ],
       "how": "Mermaid's Concerns investigation",
       "kind": "Investigation",
-      "detail": "Monolith Theta, 4,000 tokens. The wiki also calls this sleeve \"Night Witch\".",
+      "detail": "Monolith Iota, 2,250 tokens. The wiki also calls this sleeve \"Night Witch\".",
       "char": "Genevieve Brennan",
       "source": "https://activematter.wiki.gg/wiki/Mermaid%27s_Concerns",
       "status": "confirmed"
@@ -144,12 +144,12 @@
         "Grenade volume −10%",
         "Medicine volume −10%"
       ],
-      "how": "Unconfirmed",
-      "kind": "Unknown",
-      "detail": "",
-      "char": "",
-      "source": "",
-      "status": "unconfirmed"
+      "how": "Monolith Theta",
+      "kind": "Monolith",
+      "detail": "Buy at Theta for 1,250 tokens.",
+      "char": "Naomi Carter",
+      "source": "https://activematter.wiki.gg/wiki/Monolith",
+      "status": "confirmed"
     },
     {
       "name": "Rhino",
@@ -261,7 +261,7 @@
       ],
       "how": "Black Hat, White Hat investigation",
       "kind": "Investigation",
-      "detail": "Monolith Iota, 7,000 tokens. Stages: 50 Active Matter in Dogorsk, 30 Enriched electronic components, refine 12 Enriched tape recorders, 15 Enriched radios, 15 Turned Soldiers in Cargo Port: Darkness.",
+      "detail": "Monolith Kappa, 3,500 tokens. Stages: 50 Active Matter in Dogorsk, 30 Enriched electronic components, refine 12 Enriched tape recorders, 15 Enriched radios, 15 Turned Soldiers in Cargo Port: Darkness.",
       "char": "Alexander Arkhangelsky",
       "source": "https://activematter.wiki.gg/wiki/Black_Hat,_White_Hat",
       "status": "confirmed"
@@ -278,7 +278,7 @@
         "Recoil −5%",
         "Ammo volume −10%"
       ],
-      "how": "Unconfirmed (possibly Serpent's Bite, Monolith Lambda)",
+      "how": "Unconfirmed (possibly Serpent's Bite, Monolith Xi)",
       "kind": "Unknown",
       "detail": "",
       "char": "",
@@ -299,7 +299,7 @@
       ],
       "how": "Psychologist's Gambit investigation",
       "kind": "Investigation",
-      "detail": "Monolith Zeta, 2,200 tokens. Stages: 25 Enriched electronic components, 10 Invisibles with pistols, 20 Hellhounds with shotguns, 20 Turned Soldiers with SMGs in Factory, 10 Enriched books in Dogorsk.",
+      "detail": "Monolith Eta, 750 tokens. Stages: 25 Enriched electronic components, 10 Invisibles with pistols, 20 Hellhounds with shotguns, 20 Turned Soldiers with SMGs in Factory, 10 Enriched books in Dogorsk.",
       "char": "Joris van Dijk",
       "source": "https://activematter.wiki.gg/wiki/Psychologist%27s_Gambit",
       "status": "confirmed"
@@ -317,7 +317,7 @@
       ],
       "how": "Jay's Negotiations investigation",
       "kind": "Investigation",
-      "detail": "Monolith Epsilon, 1,500 tokens.",
+      "detail": "Monolith Zeta, 500 tokens.",
       "char": "Mariko Sato",
       "source": "https://activematter.wiki.gg/wiki/Jay%27s_Negotiations",
       "status": "confirmed"
@@ -334,9 +334,9 @@
         "Ammo volume −10%",
         "Grenade volume −10%"
       ],
-      "how": "Monolith Delta",
+      "how": "Monolith Epsilon",
       "kind": "Monolith",
-      "detail": "Buy at Delta for 700 tokens.",
+      "detail": "Buy at Epsilon for 350 tokens.",
       "char": "Si Chen",
       "source": "https://activematter.wiki.gg/wiki/Monolith",
       "status": "confirmed"
@@ -385,7 +385,7 @@
       ],
       "how": "Ghost investigation",
       "kind": "Investigation",
-      "detail": "Monolith Kappa, 9,000 tokens, and needs the Harmonization Protocol at its second stage.",
+      "detail": "Monolith Nu, 9,000 tokens, and needs the Harmonization Protocol at its second stage.",
       "char": "Si Chen",
       "source": "https://activematter.wiki.gg/wiki/Ghost",
       "status": "confirmed"
@@ -421,7 +421,7 @@
       ],
       "how": "Phantom's Frequency investigation",
       "kind": "Investigation",
-      "detail": "Monolith Kappa, 9,000 tokens.",
+      "detail": "Monolith Mu, 6,800 tokens.",
       "char": "Nikolai Mensah",
       "source": "https://activematter.wiki.gg/wiki/Phantom%27s_Frequency",
       "status": "confirmed"
@@ -577,9 +577,9 @@
         "Melee strength +30%",
         "Grenade volume −10%"
       ],
-      "how": "Monolith Gamma",
+      "how": "Monolith Delta",
       "kind": "Monolith",
-      "detail": "Buy at Gamma for 300 tokens.",
+      "detail": "Buy at Delta for 200 tokens.",
       "char": "Alexander Arkhangelsky",
       "source": "https://activematter.wiki.gg/wiki/Monolith",
       "status": "confirmed"
@@ -641,12 +641,12 @@
       "mods": [
         "Stats not published yet"
       ],
-      "how": "Merit Offers in the To the Sky Harmonization Cycle (Dec 1, 2026)",
-      "kind": "Event",
-      "detail": "Announced as a monster specialist: she can trap zone creatures, hold them and release them at rival operatives or into rooms to flush out campers. Released creatures attack everyone except her. Other sleeves will get a lighter version of this, but some monster types can only be caught by Cicada. Full dossier still to come. Bought with Merits from the To the Sky Cycle's Merit Offers.",
-      "char": "",
-      "source": "https://activematter.game/en/news/410",
-      "status": "limited"
+      "how": "Monolith Lambda (5,000 tokens); also in the To the Sky Cycle's Merit Offers",
+      "kind": "Monolith",
+      "detail": "Announced as a monster specialist: she can trap zone creatures, hold them and release them at rival operatives or into rooms to flush out campers. Released creatures attack everyone except her. Other sleeves will get a lighter version of this, but some monster types can only be caught by Cicada. Full dossier still to come. Bought with Merits from the To the Sky Cycle's Merit Offers. The Monolith page lists it at Lambda for 5,000 tokens.",
+      "char": "Mariko Sato",
+      "source": "https://activematter.wiki.gg/wiki/Monolith",
+      "status": "confirmed"
     }
   ]
 }

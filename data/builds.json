@@ -1,10 +1,11 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "skills": {
     "how": [
       "Each time your operative levels up you get materials and pick one passive skill from a skill tree.",
       "The tree is different for every player and reshuffles with each new Personal Timeline, so there's no fixed best order. Pick by goal instead.",
-      "Skills stack with your body sleeve and chronogenes. Check Modified Stats on the Characteristics screen after each pick; some bonuses stack less than 1:1.", "Since 0.5.0.77 starting a new Personal Timeline can grant a permanent bonus skill-tree point, up to three total (https://activematter.game/en/news/408)."
+      "Skills stack with your body sleeve and chronogenes. Check Modified Stats on the Characteristics screen after each pick; some bonuses stack less than 1:1.",
+      "Since 0.5.0.77 starting a new Personal Timeline can grant a permanent bonus skill-tree point, up to three total (https://activematter.game/en/news/408)."
     ],
     "priorities": [
       {
@@ -24,7 +25,7 @@
         "pick": "One combat, one survival and one utility skill before specializing."
       }
     ],
-    "agency": "The Agency investigations Vitality and Chronogene Theory (Monolith Beta) and Strength and Perception (Delta) are cheap and build on your characteristics. Grab them as soon as they unlock."
+    "agency": "The Agency investigations Chronogene Theory (Monolith Delta), Vitality (Epsilon), Perception (Zeta) and Strength (Eta) are cheap and build on your characteristics. Grab them as soon as they unlock."
   },
   "chrono": {
     "how": [
@@ -33,7 +34,7 @@
       "You can own only one chronogene of each type at a time.",
       "Tier III has 10 charges. Dying burns charges; at 0 it drops to Tier II. Overcharged ones (Overunstable) burn 1–2 per death.",
       "Tier III synthesis: 20 Active Matter + 3 random Tier II chronogenes, instant, random result. Mixed inputs favor the majority color.",
-      "Other chronogenes come from the Replicator using creature remains (Distorted, Dendroid, Shy Girl, Devourer…). Epsilon unlocks Tier III synthesis.",
+      "Other chronogenes come from the Replicator using creature remains (Distorted, Dendroid, Shy Girl, Devourer…). Tier II synthesis unlocks at Monolith Epsilon, Tier III at Theta.",
       "Equipped chronogenes are discarded when you start a new Personal Timeline. Unequip the good ones first.",
       "Effects stack, but not 1:1."
     ],
@@ -639,7 +640,7 @@
       "Remains you don't need refine for 40 credits each (pristine ones for 120).",
       "Since 0.5.0.46 the Fusion menu shows every possible result, even 0% ones, sorted by chance; picking a target result filters in the chronogenes it needs. Mixed-color synthesis odds were also corrected."
     ],
-    "abilitySource": "Ability chronogenes don't drop from normal monster remains. They come from Tier III random synthesis (20 Active Matter + 3 Tier II chronogenes, unlocked at Monolith Epsilon) and the Rare chronogene recipe from the Distorted Chronogene Study investigation.",
+    "abilitySource": "Ability chronogenes don't drop from normal monster remains. They come from Tier III random synthesis (20 Active Matter + 3 Tier II chronogenes, unlocked at Monolith Theta) and the Rare chronogene recipe from the Distorted Chronogene Study investigation.",
     "noRemains": "Not tied to any monster's remains. Get it from random Tier II/III synthesis."
   },
   "builds": [

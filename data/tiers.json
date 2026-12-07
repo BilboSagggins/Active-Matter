@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "sources": {
     "blog": {
       "name": "activematter.blog",
@@ -357,7 +357,7 @@
         },
         {
           "name": "Cassettes (Space Work Universe, Black Iron, Driving Home, Back Again, Blackmail)",
-          "why": "Ingredient for the Keys fuse recipe at Monolith Delta."
+          "why": "Ingredient for the Keys fuse recipe at Monolith Zeta."
         },
         {
           "name": "Accumulator batteries",
@@ -492,7 +492,7 @@
       "rows": [
         {
           "name": "Large Backpack",
-          "note": "Unlocked from the Monolith. The goal."
+          "note": "Monolith Iota shop, 800 tokens. The goal."
         },
         {
           "name": "Hiking & climbing packs",
@@ -510,7 +510,7 @@
       "rows": [
         {
           "name": "Large Magazine Rig",
-          "note": "+600 storage and 30% smaller ammo and grenades. Shop 4,500 credits or 1,500 Monolith Tokens; also Replicator and Fusion.",
+          "note": "+600 storage and 30% smaller ammo and grenades. Shop 4,500 credits or 1,500 Monolith Tokens at Lambda; also Replicator and Fusion.",
           "find": "Rigs"
         },
         {
