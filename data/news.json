@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-01T22:45:56.883Z",
+  "updated": "2026-12-09T17:58:49.231Z",
   "source": "Steam news for app 2887580",
   "items": [
+    {
+      "date": "2026-12-09",
+      "title": "Update 0.5.0.93",
+      "kind": "patch",
+      "summary": "Monsters Alpha Mimic and Omega Mimic attacks now deal damage to vehicles. The Omega Mimic can now also knock Operatives out of vehicles. Small Mimics now take damage when hit by a vehicle. Fixed an issue where boulders thrown by the Omega Mimic often failed to reach their target.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109913"
+    },
     {
       "date": "2026-12-01",
       "title": "The \"To the Sky\" Harmonization Cycle Has Begun!",
