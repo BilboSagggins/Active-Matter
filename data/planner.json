@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "order": [
     "Default",
     "Alpha",
@@ -645,7 +645,7 @@
         "Dam"
       ],
       "steps": [
-        "Fuse 5 PP-19-01s",
+        "Fuse 5 PP-19-01s (either PP-19-01 Fusion recipe counts since 0.5.0.93)",
         "Extract 10 Enriched clocks",
         "Kill 15 Dendroids with shotguns",
         "Extract 20 Enriched VHS tapes",

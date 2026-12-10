@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "sources": {
     "blog": {
       "name": "activematter.blog",
@@ -565,6 +565,10 @@
     }
   ],
   "patchNotes": [
+    {
+      "patch": "0.5.0.93",
+      "change": "Dec 9: Alpha and Omega Mimic attacks now damage vehicles and the Omega Mimic can knock Operatives out of them; small Mimics take damage when run over; Teleporter Mimics pass through lattice doors; Distorted can dash through vehicles; the Doll no longer attacks Distorted or Flowermen; explosive crossbow bolts damage Seeds. Sprint Duration chronogene moved to the green Survivability category, three perk-tree upgrades added (sprint speed, sprint duration, hit resistance), and perk points can be reset for 350 Prime. Icarus Offices: server room is now a bonus loot zone with an epic bank-data memory card; the Icarus Medbay Pass Fusion recipe must be found and extracted (fusing a pass doesn't unlock it). Ammo crates can hold a 10-round FD-12 magazine. Banshee and Doll kills count toward the daily Monolith Token reward. Missing Floors stages can be skipped for a fee on a new timeline; both PP-19-01 Fusion recipes count for To Serve and Protect; Agent and Expert contracts are available right after buying access. Spoiled medicine, vaccine vials and ampule kits count as Chemicals. Culling of Dogorsk: smaller, shifted Cleansing Device zone and portals open 2 s after repair. A.C.U.s temporarily disabled at Gigastructure. Dam teleport moved back to the shore; some Power Plant barriers can be rammed; Relativity gets 7 cm more ground clearance. Minimap contract markers show steps, key locks and vehicle delivery points; text chat on consoles; broken-armor warning before raids."
+    },
     {
       "patch": "0.5.0.77",
       "change": "Omega Mimic's thrown boulders deal damage on a direct hit again. Vehicles can't drive through the Purge device, and monsters no longer lose track of a Purge device placed behind cover. Culling of Dogorsk: a Distorted squad now guards the final portal (the Purge wave hits them too). Killing squadmates no longer counts for kill stats, dailies, achievements or Monolith requirements. Fusion recipes can call for enriched components. FD-12 underbarrel and tactical slots are back. Spectrum Scope 1-4x is sold in the Shop again. Extracting an enriched RDG-M no longer unlocks the RDG-U blueprint by mistake. Grenade radial menu dims grenades you don't have. Cargo Port: enemies no longer spawn inside objects. Factory: the Distorted lair by the gas station moved out of the truck into the open. Each new Personal Timeline can now add a permanent bonus skill-tree point, up to three. Same day (Dec 1): the To the Sky Harmonization Cycle started, with the STG77 A3 (optic rail, subsonic .300 BLK), Ammo and Equipment airdrop signal grenades, the RDG-U smoke, an explosive crossbow bolt and sleeve accessories; Merit Offers carry the Cicada sleeve and the FD-12, 6P67 and Wolverine. The AEK-999 comes from the Badger's Trail investigation."
