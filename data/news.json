@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-09T17:58:49.231Z",
+  "updated": "2026-12-12T01:35:43.680Z",
   "source": "Steam news for app 2887580",
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "Update 0.5.0.94",
+      "kind": "patch",
+      "summary": "Fixed an issue where a notification stating that the group leader had selected a different raid would appear mid-raid, even though the leader hadn‘t changed the selection. Weapons and Equipment Weapon camouflage no longer increases weapon weight.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118538"
+    },
     {
       "date": "2026-12-09",
       "title": "Update 0.5.0.93",
@@ -183,13 +190,6 @@
       "kind": "news",
       "summary": "Eyeing the Advanced or Deluxe Edition? They'll get cheaper too: both editions include the Standard Edition. Call your friends and dive into anomalous zones you wouldn't dare raid alone.",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114045839"
-    },
-    {
-      "date": "2026-10-26",
-      "title": "Active Matter on Steam Deck!",
-      "kind": "news",
-      "summary": "Thanks to every Operative playing the game on these devices and sharing their impressions. We’ll see you in the Multiverse!",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114045537"
     }
   ]
 }
