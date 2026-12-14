@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "sources": {
     "blog": {
       "name": "activematter.blog",
@@ -566,6 +566,10 @@
   ],
   "patchNotes": [
     {
+      "patch": "0.5.0.94",
+      "change": "Dec 11: weapon camouflage no longer adds weight. After a perk-tree reset a whole branch can be planned and unlocked with one confirmation. Operatives teleported by the Omega Mimic no longer get stuck inside the Alpha Mimics on its body. Power Plant investigation stages already completed can be skipped with Monolith Tokens on a new Personal Timeline. Icarus Offices environment fixes; false mid-raid 'leader changed raid' notice fixed."
+    },
+    {
       "patch": "0.5.0.93",
       "change": "Dec 9: Alpha and Omega Mimic attacks now damage vehicles and the Omega Mimic can knock Operatives out of them; small Mimics take damage when run over; Teleporter Mimics pass through lattice doors; Distorted can dash through vehicles; the Doll no longer attacks Distorted or Flowermen; explosive crossbow bolts damage Seeds. Sprint Duration chronogene moved to the green Survivability category, three perk-tree upgrades added (sprint speed, sprint duration, hit resistance), and perk points can be reset for 350 Prime. Icarus Offices: server room is now a bonus loot zone with an epic bank-data memory card; the Icarus Medbay Pass Fusion recipe must be found and extracted (fusing a pass doesn't unlock it). Ammo crates can hold a 10-round FD-12 magazine. Banshee and Doll kills count toward the daily Monolith Token reward. Missing Floors stages can be skipped for a fee on a new timeline; both PP-19-01 Fusion recipes count for To Serve and Protect; Agent and Expert contracts are available right after buying access. Spoiled medicine, vaccine vials and ampule kits count as Chemicals. Culling of Dogorsk: smaller, shifted Cleansing Device zone and portals open 2 s after repair. A.C.U.s temporarily disabled at Gigastructure. Dam teleport moved back to the shore; some Power Plant barriers can be rammed; Relativity gets 7 cm more ground clearance. Minimap contract markers show steps, key locks and vehicle delivery points; text chat on consoles; broken-armor warning before raids."
     },
@@ -706,6 +710,7 @@
       "Test builds in the Shelter shooting range before a raid.",
       "Bulky optics and stocks cost volume you could use for loot.",
       "Since To the Sky (Nov 11, 2026) a mod's weight replaces the stock part's weight instead of adding to it (starting with the AK-74).",
+      "Since 0.5.0.94 weapon camouflage no longer adds weight, so skins are free to use.",
       "Since To the Sky the M4A1 and M110A1 have side tactical rails and an underbarrel mount.",
       "Since 0.5.0.33 optical and thermal sights no longer add recoil, and zoom or field of view no longer shifts where the bullet lands, so a magnified optic has no hidden handling cost beyond weight and volume."
     ]

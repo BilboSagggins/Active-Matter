@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-14",
   "route": [
     {"step": "Start in Isolated Raids", "detail": "Isolated Raids are PvE only (green icon on the mission board). Learn maps and extractions there before Open Raids (blue). Reroll operative objectives for easier ones with the same payout; you start with 3 rerolls."},
     {"step": "Alpha → Beta", "detail": "Alpha is free (25,000 credits, Shegolskoe access, more Shelter storage). Beta only needs 238 Monolith Tokens spent and opens Airport and the Fusion Module. The ladder now runs 14 levels, Alpha to Xi; each needs a total of tokens spent plus a few objectives."},
@@ -18,7 +18,7 @@
     "Refine items for credits and chronotraces, Enriched (blue-tinted) items first.",
     "Investigations can be done once per cycle and are the main source of Replicator blueprints, fusion recipes and Shelter upgrades.",
     "Since 0.5.0.93 Banshee and Doll kills count toward the daily Monolith Token reward, and Agent and Expert contracts can be done right after you buy access in the Monolith.",
-    "Not happy with your perk-tree picks? Since 0.5.0.93 a reset costs 350 Prime and lets you spend the points again."
+    "Not happy with your perk-tree picks? Since 0.5.0.93 a reset costs 350 Prime and lets you spend the points again. Since 0.5.0.94 you can plan a whole branch and unlock it in one confirmation."
   ],
   "currencies": [
     {"name": "Credits", "use": "Shop: guns, plates, ammo, consumables", "source": "Selling and refining loot"},
@@ -45,7 +45,7 @@
     {"level": "Xi", "tokens": "172,550", "needs": "100 primary and 200 operative objectives", "unlocks": "3,250 Merits, Progress Echo (new levels cost 30% fewer tokens), XV ACP, Titan plate (XL), AEK-999 Suppressor, KA-50, T-90; Badger's Trail, Serpent's Bite, Self-Tuning, Strength Limit. Most Xi rewards carry over between timelines"}
   ],
   "reset": {
-    "kept": "Merits, Prime, and equipped gear (moved to a temporary stash). Shelter items stay but may become decorative only. Since 0.5.0.77 each new timeline can also add a permanent bonus skill-tree point (up to three total), and one started while two Harmonization Cycles overlap unlocks both if Cycle 2 isn't unlocked yet. Since 0.5.0.93 you can pay an extra fee to skip The Missing Floors investigation stages on a new timeline, and the game warns you before you lose dog tags that aren't equipped or on the display stand.",
+    "kept": "Merits, Prime, and equipped gear (moved to a temporary stash). Shelter items stay but may become decorative only. Since 0.5.0.77 each new timeline can also add a permanent bonus skill-tree point (up to three total), and one started while two Harmonization Cycles overlap unlocks both if Cycle 2 isn't unlocked yet. Since 0.5.0.93 you can pay an extra fee to skip The Missing Floors investigation stages on a new timeline, and since 0.5.0.94 Power Plant investigation stages you already finished can likewise be skipped with Monolith Tokens, and the game warns you before you lose dog tags that aren't equipped or on the display stand.",
     "lost": "Equipped chronogenes. Monolith access drops back to Alpha."
   },
   "investigations": [
