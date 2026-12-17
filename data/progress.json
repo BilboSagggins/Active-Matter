@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "route": [
     {"step": "Start in Isolated Raids", "detail": "Isolated Raids are PvE only (green icon on the mission board). Learn maps and extractions there before Open Raids (blue). Reroll operative objectives for easier ones with the same payout; you start with 3 rerolls."},
     {"step": "Alpha → Beta", "detail": "Alpha is free (25,000 credits, Shegolskoe access, more Shelter storage). Beta only needs 238 Monolith Tokens spent and opens Airport and the Fusion Module. The ladder now runs 14 levels, Alpha to Xi; each needs a total of tokens spent plus a few objectives."},
@@ -98,7 +98,6 @@
     {"name":"Black Hat, White Hat","cat":"Journey of Consciousness","level":"Kappa","tokens":"3,500"},
     {"name":"The Watchman's Footsteps","cat":"Weapons","level":"Lambda","tokens":"1,700"},
     {"name":"Resonance","cat":"Agency","level":"Lambda","tokens":"8,000"},
-    {"name":"Breaking Point","cat":"Agency","level":"Lambda","tokens":"","pick":"Unlocks the Guts body sleeve (from Sergei Volkov)."},
     {"name":"Suppressor's Whisper","cat":"Equipment","level":"Mu","tokens":"1,400"},
     {"name":"The Impact That Came From Above","cat":"Equipment","level":"Mu","tokens":"2,500"},
     {"name":"Controlled Impulse","cat":"Weapons","level":"Mu","tokens":"2,800"},
@@ -115,7 +114,7 @@
     {"name":"Large Caliber","cat":"Weapons","level":"Xi","tokens":"8,000"},
     {"name":"Serpent's Bite","cat":"Journey of Consciousness","level":"Xi","tokens":"13,200"},
     {"name":"Self-Tuning","cat":"Agency","level":"Xi","tokens":"22,500"},
-    {"name":"Strength Limit","cat":"Agency","level":"Xi","tokens":"12,500"},
+    {"name":"Strength Limit","cat":"Journey of Consciousness","level":"Xi","tokens":"12,500","pick":"Unlocks the Guts body sleeve (from Sergei Volkov)."},
     {"name":"Badger's Trail","cat":"Weapons","level":"Xi","tokens":"9,250","pick":"Unlocks the AEK-999 machine gun (To the Sky)."},
     {"name":"Bulwark on the Frontline","cat":"Journey of Consciousness","level":"Chain","tokens":"","after":"Field Work Protocol"},
     {"name":"Predator's Trail","cat":"Journey of Consciousness","level":"Chain","tokens":"","after":"Rock of Solitude"},

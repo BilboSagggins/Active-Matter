@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "order": [
     "Default",
     "Alpha",
@@ -608,13 +608,31 @@
       "url": "https://activematter.wiki.gg/wiki/Ghost",
       "gives": "Ghost sleeve (needs Harmonization stage 2)"
     },
-    "Breaking Point": {
-      "level": "Lambda",
-      "tokens": 0,
-      "mobs": [],
-      "maps": [],
-      "steps": [],
-      "url": "",
+    "Strength Limit": {
+      "level": "Xi",
+      "tokens": 12500,
+      "mobs": [
+        [
+          "Alpha Flowerman",
+          1,
+          "in Downtown"
+        ]
+      ],
+      "maps": [
+        "Downtown",
+        "Factory",
+        "Ozernoe",
+        "Dogorsk",
+        "Shegolskoe"
+      ],
+      "steps": [
+        "Kill 1 Alpha Flowerman (Downtown)",
+        "Deliver the car with equipment (Factory)",
+        "Catch and extract an Invisible alive (Ozernoe)",
+        "Pick up the construction materials airdrop (Dogorsk)",
+        "Pick up the equipment airdrop (Shegolskoe)"
+      ],
+      "url": "https://activematter.wiki.gg/wiki/Strength_Limit",
       "gives": "Guts sleeve"
     },
     "Steel and Analysis": {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-17",
   "how": [
     "You pick a starting operative at the start of each Personal Timeline. Each operative has a starter investigation that unlocks a sleeve and opens a second one: Steel and Analysis → Guardian → To Serve and Protect → Vanguard (Mariko Sato); Field Work Protocol → Pulse → Bulwark on the Frontline → Bulwark (Genevieve Brennan); Rock of Solitude → Rock → Predator's Trail (Kwame Mensah); The Price of Progress → Fugitive → Strategist Protocol → Fuse (Joris van Dijk).",
     "Other operatives' starter chains open after you complete a Monolith Cycle, and finishing a cycle lets you pick a new default sleeve.",
@@ -239,11 +239,11 @@
       "mods": [
         "Reworked in 0.4.0.182 to match Knight's stats; older stats: melee proof +20%, recoil −5%"
       ],
-      "how": "Breaking Point investigation",
+      "how": "Strength Limit investigation",
       "kind": "Investigation",
-      "detail": "Sergei Volkov's investigation at Monolith Lambda. Reaching Lambda only opens it; you still have to finish it.",
+      "detail": "Sergei Volkov's five-stage investigation, 12,500 tokens. The Monolith ladder lists it at Xi (the investigation's own, older wiki page says Lambda). Reaching the level only opens it; you still have to finish it.",
       "char": "",
-      "source": "",
+      "source": "https://activematter.wiki.gg/wiki/Strength_Limit",
       "status": "confirmed"
     },
     {
