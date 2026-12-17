@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-12T01:35:43.680Z",
+  "updated": "2026-12-17T20:37:08.300Z",
   "source": "Steam news for app 2887580",
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "New Year Sale!",
+      "kind": "news",
+      "summary": "Standard Edition: 30% off Advanced Edition: 35% off Deluxe Edition: 35% off The winter break is right around the corner! Why not spend it surviving the Multiverse with your friends? Drop into Dalniy Island, brave the hazards of Anguka Anga, or fight through the fractured streets of Saltriver City.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732664"
+    },
     {
       "date": "2026-12-11",
       "title": "Update 0.5.0.94",
@@ -183,13 +190,6 @@
       "kind": "patch",
       "summary": "Gameplay and Balance Pressing the fence-cutting keybind again no longer cancel the action once it has begun. Fixed instances of camera \"jitter\" when the direction of gravity changed. Fall damage has been restored to its intended values.",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114048527"
-    },
-    {
-      "date": "2026-10-26",
-      "title": "Frightfully Good Deal: Active Matter at the \"Steam Scream V\" Festival!",
-      "kind": "news",
-      "summary": "Eyeing the Advanced or Deluxe Edition? They'll get cheaper too: both editions include the Standard Edition. Call your friends and dive into anomalous zones you wouldn't dare raid alone.",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114045839"
     }
   ]
 }
