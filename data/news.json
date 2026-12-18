@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-18T15:04:49.013Z",
+  "updated": "2026-12-18T20:35:13.840Z",
   "source": "Steam news for app 2887580",
   "items": [
+    {
+      "date": "2026-12-18",
+      "title": "Coming Soon: Raid Replays",
+      "kind": "news",
+      "summary": "You’ve been asking for them for a long time, and they’re almost here! Soon, you’ll be able to download and watch replays of your Open Raids from the Raid Archive. Finally, you’ll have answers to those lingering questions.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738163"
+    },
     {
       "date": "2026-12-18",
       "title": "Winter Protocol: What’s New in the Multiverse",
@@ -183,13 +190,6 @@
       "kind": "news",
       "summary": "raids. For those not up to speed: the BTR-80A has eight wheels, a 30 mm autocannon and armor that shrugs off bullets and claws alike. Finding one is easy. But without fuel and ammo it’s dead weight, so you’ll also have to scavenge a fuel canister and ammunition. Whoever pulls it off first takes the wheel.",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302239086"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "The Agency’s Readings Have Breached Critical Thresholds!",
-      "kind": "news",
-      "summary": "Attention, Operatives! Rifts have fractured the boundary between our sector and an adjacent branch of the Multiverse. Through these fractures, \"residual imprints\" are leaking into our quantum-unstable zones — echoes of entities erased from alternate timelines. But hostiles aren’t the only things crossing over.",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302237742"
     }
   ]
 }
