@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-17T20:37:08.300Z",
+  "updated": "2026-12-18T15:04:49.013Z",
   "source": "Steam news for app 2887580",
   "items": [
+    {
+      "date": "2026-12-18",
+      "title": "Winter Protocol: What’s New in the Multiverse",
+      "kind": "news",
+      "summary": "In addition, aim behavior when an Operative is hit will be reworked: your aim will be thrown off less when you take damage. Five new civilian vehicles are coming to raids in Anguka Anga and Saltriver City.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737570"
+    },
     {
       "date": "2026-12-17",
       "title": "New Year Sale!",
@@ -183,13 +190,6 @@
       "kind": "news",
       "summary": "Attention, Operatives! Rifts have fractured the boundary between our sector and an adjacent branch of the Multiverse. Through these fractures, \"residual imprints\" are leaking into our quantum-unstable zones — echoes of entities erased from alternate timelines. But hostiles aren’t the only things crossing over.",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302237742"
-    },
-    {
-      "date": "2026-10-27",
-      "title": "Update 0.4.0.208",
-      "kind": "patch",
-      "summary": "Gameplay and Balance Pressing the fence-cutting keybind again no longer cancel the action once it has begun. Fixed instances of camera \"jitter\" when the direction of gravity changed. Fall damage has been restored to its intended values.",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847286114048527"
     }
   ]
 }
