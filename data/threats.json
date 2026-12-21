@@ -1,12 +1,14 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "rules": [
     "Plant-like enemies (Flowermen, Dendroids, Swarms): burn them.",
     "Anything with a human head: aim for the head.",
     "Tiny chasers (Seeds, Mimics): don't waste ammo. One shot or a melee hit.",
     "A car that moves by itself: shoot the windshield, back off before it dies.",
     "Statues freeze while watched; Shy Girl attacks if you stare. Know which is which.",
-"Since 0.5.0.33 new monsters no longer spawn in a habitat while players are nearby, so a cleared nest stays clear while you're there."
+"Since 0.5.0.33 new monsters no longer spawn in a habitat while players are nearby, so a cleared nest stays clear while you're there.",
+    "Since 0.5.1.26 (Dec 21, 2026) Public Raids have far fewer monsters: gunfights pull in fewer of them and fewer loot spots are crowded.",
+    "Grenades bounce off walls and other surfaces since 0.5.1.26, so mind the rebound indoors."
   ],
   "threats": [
     {"name":"BTR-80A","kind":"Vehicle","danger":4,"counters":["Listen","Avoid","Cover","Explosives"],"where":[],
@@ -49,9 +51,9 @@
      "does":"Mannequin-like figure in a blur. Staring at her makes her attack, even through glass.",
      "beat":["Look away immediately if you catch sight of her.","If you fight, use heavy fire from cover and never in a narrow corridor."],
      "drops":"3–4× more Active Matter since 0.4.0.156."},
-    {"name":"Statue","kind":"Monster","danger":3,"counters":["Explosives","Keep eyes on it"],"where":[],
+    {"name":"Statue","kind":"Monster","danger":3,"counters":["Explosives","Heavy sniper","War Hammer","Keep eyes on it"],"where":[],
      "does":"Frozen while you watch it, rushes you when you look away.",
-     "beat":["Usually skip it: keep looking at it and back out of the area.","Bullets barely work. Use grenades if you must kill it."],
+     "beat":["Usually skip it: keep looking at it and back out of the area.","Bullets barely work. Use grenades if you must kill it.","Since 0.5.1.26 the War Hammer, M82A1, KSVK and VSSK Vykhlop deal more damage to Statues, so bring one for Statue-kill objectives."],
      "drops":"Nothing special."},
     {"name":"Banshee","kind":"Monster","danger":3,"counters":["Listen"],"where":["icarus"],
      "does":"New in the To the Sky update (Nov 11, 2026). Lives in the Icarus Offices raid inside the Vanilla skyscraper above Saltriver City. Its behavior isn't documented yet.",
@@ -59,7 +61,7 @@
      "drops":"Unconfirmed. Kills count toward the daily Monolith Token reward since 0.5.0.93.","source":"https://activematter.game/en/news/385"},
     {"name":"Omega Mimic","kind":"Boss","danger":4,"counters":["Explosives","Rifle","Range"],"where":["dog"],
      "does":"Huge armored Mimic that has swallowed several vehicles and holds Dogorsk's city center in the Culling of Dogorsk isolated raid (opened Nov 19, 2026). Up close its tendrils hit you even behind cover; at range it throws concrete chunks or drags you under its body. It also fires a burning beam (0.5.0.55 added charge-up and firing sounds for it). Its attacks can damage your devices and turrets.",
-     "beat":["Killing it is optional but makes extraction much easier.","Bring explosives, but expect to need more than one RPG-7 rocket: 0.5.0.33 cut the shaped-charge jet to 200 damage (blast damage unchanged).","Don't trust cover at close range; keep your distance and listen for the beam's charge-up.","The center-screen hit indicator is off for Alpha and Omega Mimics since 0.5.0.55, so don't rely on it to confirm hits.", "0.5.0.70 fixed grenades over-damaging it: one blast now hits at most three nearby tendrils, so plan on more explosives than before. The flower traps that sprout after it dies are now capped in number.","0.5.0.77 fixed its thrown boulders doing no damage, so direct hits hurt again: keep moving at range.","Since 0.5.0.93 its attacks damage vehicles and it can knock Operatives out of them, so a car is no longer safe cover or a safe getaway near it. The same patch fixed its boulders often falling short of their target and changed how it behaves near the tall monument and the tunnel.","0.5.0.94 fixed Operatives getting stuck inside the Alpha Mimics on its body after it teleports them."],
+     "beat":["Killing it is optional but makes extraction much easier.","Bring explosives, but expect to need more than one RPG-7 rocket: 0.5.0.33 cut the shaped-charge jet to 200 damage (blast damage unchanged).","Don't trust cover at close range; keep your distance and listen for the beam's charge-up.","The center-screen hit indicator is off for Alpha and Omega Mimics since 0.5.0.55, so don't rely on it to confirm hits.", "0.5.0.70 fixed grenades over-damaging it: one blast now hits at most three nearby tendrils, so plan on more explosives than before. The flower traps that sprout after it dies are now capped in number.","0.5.0.77 fixed its thrown boulders doing no damage, so direct hits hurt again: keep moving at range.","Since 0.5.0.93 its attacks damage vehicles and it can knock Operatives out of them, so a car is no longer safe cover or a safe getaway near it. The same patch fixed its boulders often falling short of their target and changed how it behaves near the tall monument and the tunnel.","0.5.0.94 fixed Operatives getting stuck inside the Alpha Mimics on its body after it teleports them.","Since 0.5.1.26 crossbow bolts no longer pass through its legs, and explosive bolts that hit its torso deal their full blast damage (almost none before)."],
      "drops":"Omega Mimic Core and a Legendary Container that can hold a fully kitted-out weapon (redesigned as a safe in 0.5.0.70). Killing it unlocks its Bestiary entry (0.5.0.55).","source":"https://activematter.game/en/news/405"},
     {"name":"Wall-climber Mimic","kind":"Monster","danger":2,"counters":["Range","Cover"],"where":["down","park"],
      "does":"New Mimic variant in Saltriver City (To the Sky, Nov 11, 2026). Climbs walls and throws clumps of matter at you from range.",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "notes": "Hangar, attic and Port crane keys can all roll from the Keys fuse recipe (Monolith level Zeta, 225 Monolith Tokens): one cassette (Space Work Universe, Black Iron, Driving Home, Back Again or Blackmail) + one Accumulator battery, Damaged ammo or Fuse. The output key is random.",
   "keys": [
     {"name":"Caretaker's storage room key","map":"Icarus Offices","opens":"The Caretaker's (Warden's) storage room","found":"Next to the Caretaker's wallet, in the same raid","craft":"No","uses":"Raid only: can't be extracted","loot":"Valuables (see Warden's storeroom on the Icarus Offices map)","source":"https://www.fpsnews.net/active-matter/patch-notes/active-matter-0-5-0-46-notes-de-mise-a-jour-completes/"},
@@ -33,6 +33,7 @@
     {"name":"Lab key","map":"Factory","opens":"Institute's experimental lab on the upper floors of Factory #1 (additional objective Active Matter Device: photograph the main device)","found":"Spare copy in a safe at the checkpoint near the factory","craft":"Unknown","uses":"?","loot":"Objective progress; finishing it unlocks an alternate AK-74M Refiner recipe","source":"https://activematter.wiki.gg/wiki/Active_Matter_Device"},
     {"name":"Metal door key","map":"Shegolskoe","opens":"Hidden suspicious room (additional objective Surveillance Post)","found":"Briefcase on the balcony of house #7","craft":"No","uses":"Consumed on use or extract","loot":"Objective progress","source":"https://activematter.wiki.gg/wiki/Metal_door_key"},
     {"name":"The key to the safe","map":"Airport","opens":"Safe for the Cargo Manifest additional objective","found":"Briefcase in the bed of a truck, in the parking lot north of the Military Camp outside the Airport (the in-game description says the control tower instead)","craft":"No","uses":"Consumed on use or extract","loot":"Cargo manifest (objective item)","source":"https://activematter.wiki.gg/wiki/The_key_to_the_safe."},
-    {"name":"Key-Memory Card","map":"Singularity Point","opens":"Storage room doors (Memory Card primary objective)","found":"Body of a dead Turned Soldier inside the concrete facility","craft":"No","uses":"Consumed on use or extract","loot":"Unconfirmed","source":"https://activematter.wiki.gg/wiki/Key-Memory_Card"}
+    {"name":"Key-Memory Card","map":"Singularity Point","opens":"Storage room doors (Memory Card primary objective)","found":"Body of a dead Turned Soldier inside the concrete facility","craft":"No","uses":"Consumed on use or extract","loot":"Unconfirmed","source":"https://activematter.wiki.gg/wiki/Key-Memory_Card"},
+    {"name":"Key to the wall safe","map":"Park","opens":"Wall safe at the security post (Controlled Impulse investigation)","found":"Body of a dead Turned Soldier on the bottom floor of the administration building","craft":"No","uses":"Consumed on use or extract","loot":"Blueprints for a homemade gas-operated system (objective item)","source":"https://activematter.wiki.gg/wiki/Key_to_the_wall_safe"}
   ]
 }

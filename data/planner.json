@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "order": [
     "Default",
     "Alpha",
@@ -287,7 +287,7 @@
       ],
       "steps": [
         "Refine 20 Enriched assault rifles",
-        "Extract the gas-system documents (Park)",
+        "Extract the gas-system documents (Park; wall safe at the security post, key on a dead Turned Soldier on the administration building's bottom floor)",
         "Kill 40 Turned Soldiers with ARs (HQ)",
         "Kill 15 Devourers (Factory)",
         "Extract 25 Enriched tools (Dam)",
@@ -1301,7 +1301,7 @@
       "sub": "Assault rifle",
       "kind": "Monolith",
       "level": "Eta",
-      "note": "Monolith Eta shop (400 tokens); also a To the Sky Harmonization Cycle reward. Optic rail, subsonic .300 BLK."
+      "note": "Monolith Eta shop (400 tokens); also a To the Sky Harmonization Cycle reward. Optic rail, subsonic .300 BLK. 0.5.1.26 slightly cut the .300 BLK version's horizontal recoil."
     },
     {
       "name": "Wolverine",
@@ -1309,7 +1309,7 @@
       "sub": "Assault rifle",
       "kind": "Monolith",
       "level": "Mu",
-      "note": "Monolith Mu shop (2,650 tokens); also sold for Merits in the To the Sky Cycle's Merit Offers."
+      "note": "Monolith Mu shop (2,650 tokens); also sold for Merits in the To the Sky Cycle's Merit Offers. 0.5.1.26 reduced its recoil and added a rare 40-round magazine."
     },
     {
       "name": "AEK-999",
@@ -1327,7 +1327,7 @@
       "kind": "Shop",
       "inv": null,
       "level": null,
-      "note": "Added in To the Sky (Nov 11, 2026). How it unlocks isn't documented yet; Saltriver City armories and military containers hold US/NATO weapons."
+      "note": "Added in To the Sky (Nov 11, 2026). How it unlocks isn't documented yet; Saltriver City armories and military containers hold US/NATO weapons. Deals more damage to Statues since 0.5.1.26."
     },
     {
       "name": "FD-12",

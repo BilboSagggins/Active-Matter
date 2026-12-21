@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-21",
   "maps": [
     {
       "id": "cargo",
@@ -242,7 +242,7 @@
       "id": "dog",
       "name": "Dogorsk",
       "image": "maps/dogorsk.webp",
-      "summary": "Rotating events: helicopter and checkpoint spawns can swap each raid. Extraction points are dynamic.",
+      "summary": "Rotating events: helicopter and checkpoint spawns can swap each raid. Extraction points are dynamic. In the Culling of Dogorsk isolated raid the keycard no longer spawns in key-locked rooms such as military hangars (0.5.1.26).",
       "nodes": [
         {
           "x": 58.7,
@@ -1150,7 +1150,7 @@
       "id": "icarus",
       "name": "Icarus Offices",
       "image": "",
-      "summary": "The floating Vanilla skyscraper above Saltriver City (To the Sky). Since 0.5.0.33 a portal pair links the tilted gravity island at the lower east entrance with the inverted floor at the top of the building. Marker positions are schematic. 0.5.0.46 added navigation signs and arrows, fixed the elevator-shaft ↔ shopping-gallery portal exits and stopped endless respawns in the gravity zones above Vanilla Mall. 0.5.0.70 replaced the one-way portal exit markers, added arrows through the floating labyrinth and made gravity zones clearer; themed loot now spawns in the casino in the Vanilla Business Center's hotel section (position not documented).",
+      "summary": "The floating Vanilla skyscraper above Saltriver City (To the Sky). Since 0.5.0.33 a portal pair links the tilted gravity island at the lower east entrance with the inverted floor at the top of the building. Marker positions are schematic. 0.5.0.46 added navigation signs and arrows, fixed the elevator-shaft ↔ shopping-gallery portal exits and stopped endless respawns in the gravity zones above Vanilla Mall. 0.5.0.70 replaced the one-way portal exit markers, added arrows through the floating labyrinth and made gravity zones clearer; themed loot now spawns in the casino in the Vanilla Business Center's hotel section (position not documented). 0.5.1.26 changed the lighting in the ruined above-ground part: lights come on in different areas once power is restored. Keys, cards and the Warden's Journal aren't kept after extraction.",
       "links": [],
       "nodes": [
         {
@@ -1233,11 +1233,11 @@
     ]
   },
   "common": {
-    "Backpacks": "Backpacks drop from general loot on every map, so check any container or body. The spots marked are where players report them most: Factory garages and houses in Chagulko (Chagulko isn't on this site's maps yet). The Large Backpack is unlocked from the Monolith.",
+    "Backpacks": "Backpacks drop from general loot on every map, so check any container or body. The spots marked are where players report them most: Factory garages and houses in Chagulko (Chagulko isn't on this site's maps yet). Since 0.5.1.26 (Dec 21, 2026) Anguka Anga drops modern backpacks with local loot instead of Soviet and military ones. The Large Backpack is unlocked from the Monolith.",
     "Armor plates": "Plates come in Rusty, UHMWPE, Steel, Ceramic and Titan, in S, L and XL sizes, and drop from general loot everywhere. Ceramic is commonly reported at the Headquarters south gas station and signal posts. Titan can also be fused from a Ceramic plate plus chronotraces, and the Market sells plates.",
     "Helmets": "Helmets drop from loot crates in every raid. TFMK-I is the most bullet-resistant; EDH-Gen V is the mid-game pick. Basic helmets can also be made in the Replicator.",
     "Medical supplies": "Medical items drop in general loot across all maps. Marked spots are reliable extras: Ozernoe ZIL trucks and the Headquarters southern edge (driver's first aid kits). AI-2 kits are cheap at the Market. Since To the Sky (Nov 11, 2026), wall-mounted first aid kits are a new container type on American and African maps.",
-    "Weapon crates": "Weapon spawns are random. These are crates that reliably appear; the gun inside changes each raid. Since To the Sky, loot matches its location: in Saltriver City (Downtown, Park) armories and military containers hold US/NATO guns and NATO ammo, household containers hold pistols and hunting guns, and police department containers can hold rare and epic items. Since 0.5.0.93 ammo crates can also hold a 10-round FD-12 magazine.",
+    "Weapon crates": "Weapon spawns are random. These are crates that reliably appear; the gun inside changes each raid. Since To the Sky, loot matches its location: in Saltriver City (Downtown, Park) armories and military containers hold US/NATO guns and NATO ammo, household containers hold pistols and hunting guns, and police department containers can hold rare and epic items. Since 0.5.0.93 ammo crates can also hold a 10-round FD-12 magazine. Since 0.5.1.26 civilian containers in Anguka Anga and Saltriver City can hold Rare (blue) items, M9 and M1911A1 pistols are more common in Anguka Anga, the TT pistol occasionally turns up in Soviet loot, and a 40-round Wolverine magazine is a rare find.",
     "Rigs": "Rigs are your base inventory and come in Small, Medium and Large, plus Magazine and Medicine versions that shrink ammo, grenades or meds. The Small Rig drops in every raid and in army (military) crates, so the marked spots are military-crate hotspots. Swapping onto a dead enemy's rig gives you whatever they carried. Bigger rigs come from the Shop, Replicator or Fusion: the Large Magazine Rig adds 600 storage and cuts ammo and grenade volume by 30%.",
     "Safe containers": {
       "badge": "Shop only",

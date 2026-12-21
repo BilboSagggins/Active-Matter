@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "sources": {
     "blog": {
       "name": "activematter.blog",
@@ -296,7 +296,7 @@
         "blog": "C",
         "overgear": "B"
       },
-      "why": "Heavy with rare ammo. Lethality was boosted in 0.4.0.182, so it may be climbing."
+      "why": "Heavy with rare ammo. Lethality was boosted in 0.4.0.182, so it may be climbing. Since 0.5.1.26 it also deals more damage to Statues."
     },
     {
       "name": "Mosin Carbine",
@@ -313,7 +313,7 @@
       "tiers": {
         "blog": "B"
       },
-      "why": "Silent takedowns."
+      "why": "Silent takedowns. Since 0.5.1.26 you can swap bolt types while it's loaded, and explosive bolts deal full blast damage to the Omega Mimic's torso, but they no longer ignite civilian vehicles or penetrate armored ones."
     },
     {
       "name": "CF-400 Flamethrower",
@@ -496,7 +496,7 @@
         },
         {
           "name": "Hiking & climbing packs",
-          "note": "Drop in general loot everywhere; most reported in Factory garages and Chagulko houses. Use them until you have the Large.",
+          "note": "Drop in general loot everywhere; most reported in Factory garages and Chagulko houses. Use them until you have the Large. Since 0.5.1.26 Anguka Anga drops modern backpacks instead of Soviet and military ones.",
           "find": "Backpacks"
         },
         {
@@ -559,12 +559,16 @@
         },
         {
           "name": "Fusion",
-          "note": "Upgrades items, e.g. Ceramic (S) plate into Titan (S)."
+          "note": "Upgrades items, e.g. Ceramic (S) plate into Titan (S). Since 0.5.1.26 the strongest weapon variants need enriched versions of their weaker predecessors, so keep Enriched guns you plan to upgrade."
         }
       ]
     }
   ],
   "patchNotes": [
+    {
+      "patch": "0.5.1.26",
+      "change": "Dec 21: the \"Winter Protocol\" patch. Far fewer monsters in all Public Raids (the notes' examples: 25 monsters joining a firefight is now about 4, and crowded loot spots drop from 25% to 12%). New Year investigation Convergence Eve gives festive gear, customization, Shelter decorations and Workshop recipes. Getting hit throws your aim off less, depending on the damage that gets through armor. War Hammer, M82A1, KSVK and VSSK Vykhlop deal more damage to Statues. Grenades bounce off walls. Wolverine recoil reduced and a rare 40-round magazine added for it; STG77 A3 .300 BLK horizontal recoil slightly reduced; STG77 A3 magazine volume raised from 50 to 70 to match other standard rifle magazines; SAR2 7.62x51 muzzle brake cuts recoil 5% (was 4%). Fusing the most powerful weapon variants now needs enriched versions of their weaker predecessors, and refining non-enriched items yields more. Crossbow bolts no longer pass through the Omega Mimic's legs and explosive bolts do full blast damage to its torso, but explosive bolts no longer ignite civilian vehicles or penetrate armored ones. RDG-U smoke hides you from thermal vision. Unstable Zone raids: the main objective now rewards a modded special weapon. Anguka Anga loot reworked (modern backpacks, more M9 and M1911A1, African masks), and Rare items can appear in civilian containers there and in Saltriver City. Culling of Dogorsk: the keycard no longer spawns in key-locked rooms. Rope Anchor: a rope now stops a fatal fall after a running jump. Vehicles: five new civilian cars, damageable wheels, melee hits do damage. Missing Floors mole and clinic contracts reworked with squad-wide progress. Public Raid replays are in the Raid Archive, and a dropped connection gets one attempt to rejoin the raid."
+    },
     {
       "patch": "0.5.0.94",
       "change": "Dec 11: weapon camouflage no longer adds weight. After a perk-tree reset a whole branch can be planned and unlocked with one confirmation. Operatives teleported by the Omega Mimic no longer get stuck inside the Alpha Mimics on its body. Power Plant investigation stages already completed can be skipped with Monolith Tokens on a new Personal Timeline. Icarus Offices environment fixes; false mid-raid 'leader changed raid' notice fixed."
@@ -649,7 +653,7 @@
           "All-round: LPVO 101 (1–6×)",
           "Mid range: TA31 or UTG T4 (4×)",
           "Long range: 1P69 (6×) or SAB PM2 (4×/10×)",
-          "Night, fog or smoke: S350F thermal"
+          "Night, fog or smoke: S350F thermal (since 0.5.1.26 it can't see through RDG-U smoke)"
         ]
       },
       {
@@ -681,7 +685,8 @@
         "slot": "Magazine",
         "why": "Most mags differ only in looks; capacity is what matters. Take the standard mag unless a bigger one is available.",
         "picks": [
-          "M4 and M4A1 mags have the same stats"
+          "M4 and M4A1 mags have the same stats",
+          "Wolverine 40-round: rare raid loot since 0.5.1.26, found along with its Workshop blueprints; can also be fused or replicated"
         ]
       }
     ],
