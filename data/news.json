@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-18T20:35:13.840Z",
+  "updated": "2026-12-21T17:57:45.500Z",
   "source": "Steam news for app 2887580",
   "items": [
+    {
+      "date": "2026-12-21",
+      "title": "Update 0.5.1.26",
+      "kind": "patch",
+      "summary": "Your plans for the upcoming holidays: get your hands on some New Year gear, decorate the tree in your Shelter, and take a few beautiful shots of snowy landscapes! No need to pose under fire either: thanks to the new replay system, you can capture the perfect moment after the raid ends.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463747162"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Scheduled Maintenance Completed",
+      "kind": "news",
+      "summary": "Operatives! Today, on December 21th (09:00 UTC), the game servers will be taken offline for scheduled maintenance to deploy the update. The game may be unavailable until maintenance is complete. Follow us on social media and check the website for updates!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746873"
+    },
     {
       "date": "2026-12-18",
       "title": "Coming Soon: Raid Replays",
@@ -176,20 +190,6 @@
       "kind": "patch",
       "summary": "Investigations and Items Anomalous Biomass now drops from Swarm Hives and the Alpha Flowerman. The volume of Anomalous Biomass has been reduced so that more can be carried in the inventory. Interface Fixed incorrect tooltip text regarding the reward for a kill made by a Distorted Hunter.",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302248164"
-    },
-    {
-      "date": "2026-11-02",
-      "title": "To hell: \"Factory: Bloodbath\"",
-      "kind": "news",
-      "summary": "Infiltrate the blood-soaked factory, track down encrypted data drives, and carve through rampaging hostiles. Secure your haul, extract to the Shelter - and the Agency will make it worth your while with generous rewards.",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302247469"
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Armored Support: BTR-80A",
-      "kind": "news",
-      "summary": "raids. For those not up to speed: the BTR-80A has eight wheels, a 30 mm autocannon and armor that shrugs off bullets and claws alike. Finding one is easy. But without fuel and ammo it’s dead weight, so you’ll also have to scavenge a fuel canister and ammunition. Whoever pulls it off first takes the wheel.",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302239086"
     }
   ]
 }
