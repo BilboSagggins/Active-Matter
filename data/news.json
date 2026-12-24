@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-24T11:38:06.248Z",
+  "updated": "2026-12-24T18:52:00.669Z",
   "source": "Steam news for app 2887580",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "Update 0.5.1.37",
+      "kind": "patch",
+      "summary": "Convergence Eve Added glow sticks and lamps near caches where you can find items that unlock additional Investigations. A recipe for the festive backpack from last year’s event has been added to the rewards for the \"A Gift from Home\" investigation.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759229"
+    },
     {
       "date": "2026-12-24",
       "title": "The Agency Sends Season's Greetings to All Operatives!",
@@ -183,13 +190,6 @@
       "kind": "news",
       "summary": "Operatives are already familiar with these colossal towers looming on the horizon in the \"Downtown\"' raid. The Agency has long suspected this district was the epicenter of the incident in a different timeline.",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643342194"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Developer Q&A: November 2026",
-      "kind": "news",
-      "summary": "Squad & Matchmaking Will Isolated Raids receive matchmaking or auto-fill options so solo players can group up with random operatives, or so duos can queue with a third teammate? Are there any other improvements planned for the auto-fill squad system? We are actively working on expanding our squad functionality and…",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880479612"
     }
   ]
 }
