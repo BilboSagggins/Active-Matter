@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-23T11:34:44.505Z",
+  "updated": "2026-12-24T11:38:06.248Z",
   "source": "Steam news for app 2887580",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "The Agency Sends Season's Greetings to All Operatives!",
+      "kind": "news",
+      "summary": "Your feedback heavily shaped this year. We spent the past months listening and rolling out improvements based on your ideas. With so many community-driven changes now in place, we're stepping into 2027 ready for whatever the Multiverse throws at us next.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463758675"
+    },
     {
       "date": "2026-12-23",
       "title": "Update 0.5.1.33",
@@ -183,13 +190,6 @@
       "kind": "news",
       "summary": "Squad & Matchmaking Will Isolated Raids receive matchmaking or auto-fill options so solo players can group up with random operatives, or so duos can queue with a third teammate? Are there any other improvements planned for the auto-fill squad system? We are actively working on expanding our squad functionality and…",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848557880479612"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "New Body Sleeve: Cicada",
-      "kind": "news",
-      "summary": "",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302252153"
     }
   ]
 }
