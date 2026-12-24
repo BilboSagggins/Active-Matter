@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "rules": [
     "Plant-like enemies (Flowermen, Dendroids, Swarms): burn them.",
     "Anything with a human head: aim for the head.",
@@ -68,9 +68,9 @@
      "beat":["Break line of sight; it attacks from range, so don't stand in the open.","Check walls and building faces, not just the ground.", "Since 0.5.0.70 Downtown spawns sit farther from buildings, their spawn zone there is smaller and they no longer attack in the opening seconds of a raid."],
      "drops":"Unconfirmed.","source":"https://activematter.game/en/news/385"},
     {"name":"Doll","kind":"Monster","danger":2,"counters":["Listen"],"where":[],
-     "does":"New in the To the Sky update (Nov 11, 2026). Disguises itself as a toy. Where it spawns and how it attacks aren't documented yet. Since 0.5.0.93 it no longer attacks Distorted or Flowermen.",
-     "beat":["Be suspicious of toys lying around, like you would a parked car and Mimics."],
-     "drops":"Unconfirmed. Kills count toward the daily Monolith Token reward since 0.5.0.93.","source":"https://activematter.game/en/news/385"},
+     "does":"New in the To the Sky update (Nov 11, 2026). Disguises itself as a toy. Where it spawns and how it attacks aren't documented yet. Since 0.5.0.93 it no longer attacks Distorted or Flowermen. Since 0.5.1.33 it can hide inside any random toy found in that area, plush toys included.",
+     "beat":["Be suspicious of toys lying around, like you would a parked car and Mimics; since 0.5.1.33 that includes plush toys.","A stunned Doll twitches and breathes right after being hit, so a still one that does neither is actually dead (0.5.1.33)."],
+     "drops":"Unconfirmed. Kills count toward the daily Monolith Token reward since 0.5.0.93.","source":"https://activematter.game/en/news/425"},
     {"name":"Mimic","kind":"Monster","danger":1,"counters":["Melee"],"where":[],
      "does":"Small black tendril creature hiding in ordinary objects, then crawls on walls and ceilings.",
      "beat":["One or two melee hits usually kill it.","If several swarm you, switch to short bursts.","Since 0.5.0.93 running them over with a vehicle damages them, and Teleporter Mimics can pass through lattice doors, so a closed lattice door won't stop them."],

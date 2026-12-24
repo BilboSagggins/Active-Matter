@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "sources": {
     "blog": {
       "name": "activematter.blog",
@@ -84,7 +84,7 @@
         "overgear": "S",
         "vgtimes": "A"
       },
-      "why": "7.62×51 punch; a September update improved accuracy and added suppressor support."
+      "why": "7.62×51 punch; a September update improved accuracy and added suppressor support. Since 0.5.1.33 the Workshop makes it from the M16A4 instead of the M39 EMR."
     },
     {
       "name": "M39 EMR",
@@ -93,7 +93,7 @@
         "overgear": "S",
         "vgtimes": "A"
       },
-      "why": "Less recoil than the M14 and a long rail."
+      "why": "Less recoil than the M14 and a long rail. 0.5.1.33 lowered its raid drop chance."
     },
     {
       "name": "SVDM",
@@ -565,6 +565,10 @@
     }
   ],
   "patchNotes": [
+    {
+      "patch": "0.5.1.33",
+      "change": "Dec 23: replicating or fusing the M9 Tactical no longer needs an enriched M9 (any M9 works). The M110A1 is now made from the M16A4 instead of the M39 EMR; the M16A4 can now drop enriched, and the M39 EMR drops less often. The Crossbow shows which bolt type is loaded. After a grenade throw you get back the weapon you were holding. Helmet night-vision no longer blocks your view, and weapon sway on jumps, landings, slopes and stairs is steadier. The Doll can now hide in any random toy in its area, plush toys included, and a stunned Doll twitches and breathes so you can tell it isn't dead. Icarus Offices: the floor hole at the Warden's Room entrance is gone. A squadmate revived by a Beacon keeps their death marker on the map; squads can no longer deploy without their leader."
+    },
     {
       "patch": "0.5.1.26",
       "change": "Dec 21: the \"Winter Protocol\" patch. Far fewer monsters in all Public Raids (the notes' examples: 25 monsters joining a firefight is now about 4, and crowded loot spots drop from 25% to 12%). New Year investigation Convergence Eve gives festive gear, customization, Shelter decorations and Workshop recipes. Getting hit throws your aim off less, depending on the damage that gets through armor. War Hammer, M82A1, KSVK and VSSK Vykhlop deal more damage to Statues. Grenades bounce off walls. Wolverine recoil reduced and a rare 40-round magazine added for it; STG77 A3 .300 BLK horizontal recoil slightly reduced; STG77 A3 magazine volume raised from 50 to 70 to match other standard rifle magazines; SAR2 7.62x51 muzzle brake cuts recoil 5% (was 4%). Fusing the most powerful weapon variants now needs enriched versions of their weaker predecessors, and refining non-enriched items yields more. Crossbow bolts no longer pass through the Omega Mimic's legs and explosive bolts do full blast damage to its torso, but explosive bolts no longer ignite civilian vehicles or penetrate armored ones. RDG-U smoke hides you from thermal vision. Unstable Zone raids: the main objective now rewards a modded special weapon. Anguka Anga loot reworked (modern backpacks, more M9 and M1911A1, African masks), and Rare items can appear in civilian containers there and in Saltriver City. Culling of Dogorsk: the keycard no longer spawns in key-locked rooms. Rope Anchor: a rope now stops a fatal fall after a running jump. Vehicles: five new civilian cars, damageable wheels, melee hits do damage. Missing Floors mole and clinic contracts reworked with squad-wide progress. Public Raid replays are in the Raid Archive, and a dropped connection gets one attempt to rejoin the raid."

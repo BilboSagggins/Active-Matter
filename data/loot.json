@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "maps": [
     {
       "id": "cargo",
@@ -1188,7 +1188,7 @@
           "loot": "Valuables; every loot spot guarantees a reward during the Warden's task",
           "access": "Since 0.5.0.46: only the Caretaker's storage room key, found next to the Caretaker's wallet in the same raid; it can't be extracted. The anchor-and-rope shortcut was closed in 0.5.0.33.",
           "danger": "Unconfirmed",
-          "tip": "Reworked in 0.5.0.33: more loot spots and much better valuables. The Warden's Wallet is now Epic and can be kept or processed in the Refiner. Exact location isn't documented yet. The 0.5.0.46 notes call this the Caretaker's storage room. That patch also added signs, arrows and landmarks around the tower to make it easier to navigate.",
+          "tip": "Reworked in 0.5.0.33: more loot spots and much better valuables. The Warden's Wallet is now Epic and can be kept or processed in the Refiner. Exact location isn't documented yet. The 0.5.0.46 notes call this the Caretaker's storage room. That patch also added signs, arrows and landmarks around the tower to make it easier to navigate. 0.5.1.33 removed the hole in the floor at the Warden's Room entrance.",
           "items": [
             "Safes & valuables",
             "High-tier loot",

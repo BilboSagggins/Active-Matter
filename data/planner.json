@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "order": [
     "Default",
     "Alpha",
@@ -768,7 +768,7 @@
       "sub": "DMR",
       "kind": "Monolith",
       "level": "Lambda",
-      "note": "Monolith Lambda shop (2,400 tokens); also raid loot."
+      "note": "Monolith Lambda shop (2,400 tokens); also raid loot. Since 0.5.1.33 its Workshop recipe uses the M16A4 instead of the M39 EMR."
     },
     {
       "name": "Origin-12",
@@ -820,7 +820,7 @@
       "kind": "Shop",
       "inv": null,
       "level": null,
-      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe."
+      "note": "Shop or raid loot. Extracting one unlocks its Replicator recipe. Raid drop chance lowered in 0.5.1.33."
     },
     {
       "name": "SVDM",
