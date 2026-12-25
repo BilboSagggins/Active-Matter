@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-24T18:52:00.669Z",
+  "updated": "2026-12-25T18:46:56.180Z",
   "source": "Steam news for app 2887580",
   "items": [
+    {
+      "date": "2026-12-25",
+      "title": "New Gameplay Trailer!",
+      "kind": "news",
+      "summary": "The Agency presents a new Active Matter gameplay trailer and wishes its Operatives successful raids in 2027!",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762627"
+    },
     {
       "date": "2026-12-24",
       "title": "Update 0.5.1.37",
@@ -183,13 +190,6 @@
       "kind": "news",
       "summary": "Operatives! The Agency has cleared a route into a previously inaccessible sector of Anguka Anga. West of Headquarters, an unfinished power plant has been discovered — and it looks like it wasn’t built just to generate electricity.",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643346670"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Upcoming Raid \"Icarus Offices\": America is Going Higher",
-      "kind": "news",
-      "summary": "Operatives are already familiar with these colossal towers looming on the horizon in the \"Downtown\"' raid. The Agency has long suspected this district was the epicenter of the incident in a different timeline.",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643342194"
     }
   ]
 }
