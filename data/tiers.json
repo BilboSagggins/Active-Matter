@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "sources": {
     "blog": {
       "name": "activematter.blog",
@@ -566,6 +566,10 @@
   ],
   "patchNotes": [
     {
+      "patch": "0.5.1.37",
+      "change": "Dec 24: bipods (built-in and attachment) now cut recoil by 40% instead of 30%. Molotov and incendiary grenade fire spreads along the floor in gravity zones instead of floating. Bullet impacts show on Mimics, Dolls and some other monsters again, so hits are visible in the dark. M14 kills count toward assault rifle objectives (no longer semi-auto rifle ones). Searching car trunks counts toward container-search objectives. Some doors on American maps that wouldn't open are fixed. Convergence Eve: glow sticks and lamps now mark caches holding items that unlock extra investigations, and A Gift from Home now also rewards the recipe for last year's festive backpack (granted to those who already claimed it too). A.D.A.M. and H.E.R.A. and Donor Patient can be completed with Monolith Tokens on a new Personal Timeline."
+    },
+    {
       "patch": "0.5.1.33",
       "change": "Dec 23: replicating or fusing the M9 Tactical no longer needs an enriched M9 (any M9 works). The M110A1 is now made from the M16A4 instead of the M39 EMR; the M16A4 can now drop enriched, and the M39 EMR drops less often. The Crossbow shows which bolt type is loaded. After a grenade throw you get back the weapon you were holding. Helmet night-vision no longer blocks your view, and weapon sway on jumps, landings, slopes and stairs is steadier. The Doll can now hide in any random toy in its area, plush toys included, and a stunned Doll twitches and breathes so you can tell it isn't dead. Icarus Offices: the floor hole at the Warden's Room entrance is gone. A squadmate revived by a Beacon keeps their death marker on the map; squads can no longer deploy without their leader."
     },
@@ -721,6 +725,7 @@
       "Since To the Sky (Nov 11, 2026) a mod's weight replaces the stock part's weight instead of adding to it (starting with the AK-74).",
       "Since 0.5.0.94 weapon camouflage no longer adds weight, so skins are free to use.",
       "Since To the Sky the M4A1 and M110A1 have side tactical rails and an underbarrel mount.",
+      "Since 0.5.1.37 bipods, built-in or attached, reduce recoil by 40% (was 30%).",
       "Since 0.5.0.33 optical and thermal sights no longer add recoil, and zoom or field of view no longer shifts where the bullet lands, so a magnified optic has no hidden handling cost beyond weight and volume."
     ]
   }
