@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-28T19:10:27.353Z",
+  "updated": "2026-12-29T12:42:48.876Z",
   "source": "Steam news for app 2887580",
   "items": [
+    {
+      "date": "2026-12-29",
+      "title": "Update 0.5.1.46",
+      "kind": "patch",
+      "summary": "Raids and Loot Added the Gigastructure raid to Isolated Raids. Increased the number of rare items found in civilian backpacks at monster lair locations, as well as the chance for these items to appear as general background loot.",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463774553"
+    },
     {
       "date": "2026-12-28",
       "title": "Update 0.5.1.44",
@@ -190,13 +197,6 @@
       "kind": "news",
       "summary": "Operatives! Today, on November 11th (12:00 UTC), the game servers will be taken offline for scheduled maintenance to deploy the \"To the sky\" major update. The game may be unavailable until maintenance is complete. Follow us on social media and check the website for updates!",
       "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849192144177700"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "New Calibers and Weapons: Expanding the Arsenal",
-      "kind": "news",
-      "summary": ".300 BLK: For the Quiet Professionals A new subsonic round in the Agency’s arsenal. Paired with a suppressor, it makes for truly quiet shooting. – a familiar bullpup in a new variation. Unlike the A1, it trades the built-in optic for a rail that takes any scope.",
-      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1848664643356914"
     }
   ]
 }
