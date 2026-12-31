@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "order": [
     "Default",
     "Alpha",
@@ -922,7 +922,7 @@
       "kind": "Investigation",
       "inv": "The Link for a Better Stock",
       "level": null,
-      "note": ""
+      "note": "Since 0.5.1.41 the Shop sells it once the investigation is done."
     },
     {
       "name": "M24",
@@ -1339,7 +1339,7 @@
     }
   ],
   "notes": [
-    "Weapons and gear not tied to an investigation can be bought in the Shop or found in raids; extracting one unlocks its Replicator recipe.",
+    "Weapons and gear not tied to an investigation can be bought in the Shop or found in raids; extracting one unlocks its Replicator recipe. Since 0.5.1.41 rare weapons and gear aren't sold for credits: Workshop or raid only.",
     "Tier III of a stat chronogene needs pristine remains or Tier III synthesis (Monolith Theta). Ability chronogenes come from synthesis or the Distorted Chronogene Study recipe."
   ]
 }

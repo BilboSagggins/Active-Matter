@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "sources": {
     "blog": {
       "name": "activematter.blog",
@@ -206,7 +206,7 @@
         "overgear": "B",
         "vgtimes": "A"
       },
-      "why": "Big box for suppression and squad defense."
+      "why": "Big box for suppression and squad defense. Since 0.5.1.41 the Shop sells it once you finish its investigation, and it can drop unenriched again."
     },
     {
       "name": "M24",
@@ -551,7 +551,7 @@
       "rows": [
         {
           "name": "Market",
-          "note": "Credits buy shop guns, plates, ammo and cheap consumables like AI-2 kits."
+          "note": "Credits buy shop guns, plates, ammo and cheap consumables like AI-2 kits. Since 0.5.1.41 rare weapons, rare gear, rare mods and the large medkit aren't sold for credits; make them in the Workshop or find them in raids."
         },
         {
           "name": "Replicator",
@@ -559,12 +559,24 @@
         },
         {
           "name": "Fusion",
-          "note": "Upgrades items, e.g. Ceramic (S) plate into Titan (S). Since 0.5.1.26 the strongest weapon variants need enriched versions of their weaker predecessors, so keep Enriched guns you plan to upgrade."
+          "note": "Upgrades items, e.g. Ceramic (S) plate into Titan (S). Since 0.5.1.41 weapons used in Fusion no longer need to be enriched, but fusing rare items (and restoring rare replication charges) costs Resonance Chronotraces."
         }
       ]
     }
   ],
   "patchNotes": [
+    {
+      "patch": "0.5.1.46",
+      "change": "Dec 29: Gigastructure is now also an Isolated Raid. Civilian backpacks at monster lairs hold more rare items, and those items show up more often as background loot; duplicate bonus loot in one zone is fixed. Chronotraces Containers from level-ups and Hired Ops give 10 times more regular Chronotraces plus 5 Resonance Chronotraces, and the daily Hired Ops enemy-elimination contract now pays one container. Refining enriched Intact Weapon Specifications Documents always gives 5 Resonance Chronotraces. Resonance costs cut: IHPS Helmet fusion 2 (was 3), restoring a replication blueprint 6 (was 9), and recharging the Makarov Honorary Pistol, Nickel Plated M1911A1, Stechkin Automatic Pistol and RSh-12 4 (was 6). Refining enriched Spoiled Drugs gives 1 Chemical Chronotrace and 30 credits."
+    },
+    {
+      "patch": "0.5.1.44",
+      "change": "Dec 28: refining epic loot now always gives 1–2 Resonance Chronotraces and refining rare loot has a 25% chance of one. Rare weapons and gear still always give Resonance when refined."
+    },
+    {
+      "patch": "0.5.1.41",
+      "change": "Dec 28: weapons used in Fusion no longer need to be enriched. New rare Resonance Chronotrace is needed to fuse rare items and restore rare replication charges (New Year variants and KSVK fusion excepted); the six basic Chronotrace types are now Common. Refining rare weapons and gear gives Resonance, legendary items give 12–16 (Golden AKS-74U 10), and enriched civilian items can too. Rare weapons, gear, rare mods and the large medkit are no longer sold for credits: get them from the Workshop or raids. M249 Para added to the Shop once its investigation is done. MAC-11, M39 EMR, M110A1 and M249 Para drop unenriched again. Drone, Scout Drone and Quad Bike are now Uncommon, and the Scout Drone and Quad Bike are cheaper. Public Raid containers on Military Base, Dam and Park swap up to one epic per raid for a rare. Less vehicle body roll and fixed flip camera; vaulting can be cancelled by moving back; Flamethrower endless-flame bug fixed; Icarus Offices ground level shows routes into the levitating labyrinth; Seed traps spaced further apart so you can slip between them. Less credits from refining some Uncommon weapon samples."
+    },
     {
       "patch": "0.5.1.37",
       "change": "Dec 24: bipods (built-in and attachment) now cut recoil by 40% instead of 30%. Molotov and incendiary grenade fire spreads along the floor in gravity zones instead of floating. Bullet impacts show on Mimics, Dolls and some other monsters again, so hits are visible in the dark. M14 kills count toward assault rifle objectives (no longer semi-auto rifle ones). Searching car trunks counts toward container-search objectives. Some doors on American maps that wouldn't open are fixed. Convergence Eve: glow sticks and lamps now mark caches holding items that unlock extra investigations, and A Gift from Home now also rewards the recipe for last year's festive backpack (granted to those who already claimed it too). A.D.A.M. and H.E.R.A. and Donor Patient can be completed with Monolith Tokens on a new Personal Timeline."

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "rules": [
     "Plant-like enemies (Flowermen, Dendroids, Swarms): burn them.",
     "Anything with a human head: aim for the head.",
@@ -101,7 +101,7 @@
      "drops":"Unconfirmed."},
     {"name":"Seeds","kind":"Anomaly","danger":1,"counters":["Range"],"where":[],
      "does":"Small glowing red floating mines that chase you once triggered.",
-     "beat":["One rifle round or two pistol rounds each.","Backpedal through cleared ground while shooting them one by one.","They give up the chase sooner since 0.4.0.163.","Explosive crossbow bolts damage Seeds when they detonate (0.5.0.93). Seeds you release from an A.C.U. no longer attack monsters."],
+     "beat":["One rifle round or two pistol rounds each.","Backpedal through cleared ground while shooting them one by one.","They give up the chase sooner since 0.4.0.163.","Explosive crossbow bolts damage Seeds when they detonate (0.5.0.93). Seeds you release from an A.C.U. no longer attack monsters.","Since 0.5.1.41 Seed traps are spaced further apart, so you can slip between them into areas they used to block."],
      "drops":"Active Matter."},
     {"name":"Ball Lightning","kind":"Anomaly","danger":3,"counters":["Range","Cover"],"where":[],
      "does":"Drawn by noise; explodes on contact, injuring limbs, flipping vehicles and waking monsters. More aggressive since To the Sky (Nov 11, 2026): it chases players and zaps drones out of the air.",
